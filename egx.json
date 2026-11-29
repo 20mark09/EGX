@@ -1,10 +1,10 @@
 {
   "source": "https://beta.egx.com.eg",
-  "lastUpdated": "2026-11-29 09:46:07 AM",
+  "lastUpdated": "2026-11-29 10:01:17 AM",
   "marketStatus": {
-    "status": "Closed",
-    "status_ar": "مغلق",
-    "statusDate": "2026-11-29T09:45:58"
+    "status": "Open",
+    "status_ar": "مفتوح",
+    "statusDate": "2026-11-29T10:01:10"
   },
   "indices": {
     "EGX30": null,
@@ -15,55 +15,91 @@
   "indexCharts": {
     "EGX30": {
       "live": {
-        "change": 0,
-        "changePer": 0,
-        "high": 50311.78,
-        "close": 50311.78,
+        "change": 86.77,
+        "changePer": 0.1724645798657889,
+        "high": 50401.09,
+        "close": 50398.55,
         "open": 50311.78,
         "low": 50311.78,
-        "ytdPercent": 20.2797,
+        "ytdPercent": 20.4872,
         "date": "2026-11-29T00:00:00"
       },
-      "points": []
+      "points": [
+        {
+          "time": "2026-11-29T09:58:00",
+          "value": 50311.78
+        },
+        {
+          "time": "2026-11-29T10:00:00",
+          "value": 50401.09
+        }
+      ]
     },
     "SHARIAH": {
       "live": {
-        "change": 0,
-        "changePer": 0,
-        "high": 6088.89,
-        "close": 6088.89,
+        "change": 18.13,
+        "changePer": 0.29775542011762407,
+        "high": 6107.8,
+        "close": 6107.02,
         "open": 6088.89,
         "low": 6088.89,
-        "ytdPercent": 32.4314,
+        "ytdPercent": 32.8257,
         "date": "2026-11-29T00:00:00"
       },
-      "points": []
+      "points": [
+        {
+          "time": "2026-11-29T09:58:00",
+          "value": 6088.89
+        },
+        {
+          "time": "2026-11-29T10:00:00",
+          "value": 6107.8
+        }
+      ]
     },
     "EGX70": {
       "live": {
-        "change": 0,
-        "changePer": 0,
-        "high": 16886.22,
-        "close": 16886.22,
+        "change": 29.86,
+        "changePer": 0.17683057546330677,
+        "high": 16916.95,
+        "close": 16916.08,
         "open": 16886.22,
         "low": 16886.22,
-        "ytdPercent": 28.6537,
+        "ytdPercent": 28.8812,
         "date": "2026-11-29T00:00:00"
       },
-      "points": []
+      "points": [
+        {
+          "time": "2026-11-29T09:58:00",
+          "value": 16886.22
+        },
+        {
+          "time": "2026-11-29T10:00:00",
+          "value": 16916.95
+        }
+      ]
     },
     "EGX100": {
       "live": {
-        "change": 0,
-        "changePer": 0,
-        "high": 22679.37,
-        "close": 22679.37,
+        "change": 38.75,
+        "changePer": 0.17086012530330427,
+        "high": 22718.35,
+        "close": 22718.12,
         "open": 22679.37,
         "low": 22679.37,
-        "ytdPercent": 30.1476,
+        "ytdPercent": 30.37,
         "date": "2026-11-29T00:00:00"
       },
-      "points": []
+      "points": [
+        {
+          "time": "2026-11-29T09:58:00",
+          "value": 22679.37
+        },
+        {
+          "time": "2026-11-29T10:00:00",
+          "value": 22718.35
+        }
+      ]
     }
   },
   "constituents": {
@@ -9243,6 +9279,78 @@
   "news": {
     "disclosure": [
       {
+        "code": 298698,
+        "dateStamp": "2026-11-29T10:00:21",
+        "heading": "M.B Engineering (MBEG.CA) Reports its Financial Results (Consolidated) for the Period from 01/01/2026 to 30/09/2026 ",
+        "content": "Company Name: M.B Engineering<br />ISIN Code: EGS221V1C015<br />Currency: Egyptian Pound<br />F/S (Consolidated) Period: From 01/01/2026 to 30/09/2026<br />Net profit: 28,659,992 <br />F/S (Consolidated) Period: From 01/01/2025 to 30/09/2025<br />Net Comparative profit: 25,439,903  <br />Audit Status: Reviewed<br />Source: M.B Engineering<br />Taking minority rights into consideration<br /><img style=\"vertical-align: middle;padding:3px;\" src=\"/images/pdf.gif\"> <a href=\"/downloads/Bulletins/348165_1.pdf\" target=\"_blank\">Release from the Company in Arabic & English (513 KB)</a>",
+        "headingArabic": "أم بي للهندسةM.B (MBEG.CA) تعلن نتائج أعمالها المجمعة عن الفترة: من 01/01/2026 إلى 30/09/2026 ",
+        "contentArabic": "اسم الشركة: أم بي للهندسةM.B<br />كود الترقيم الدولي: EGS221V1C015<br />العملة: جنيه مصرى<br />القوائم المالية المجمعة عن الفترة: من 01/01/2026 إلى 30/09/2026<br />صافي الربح: 28,659,992 <br />أرقام المقارنة المجمعة عن الفترة: من 01/01/2025 إلى 30/09/2025<br />صافي الربح لفترة المقارنة: 25,439,903 <br />تقرير فحص محدود: مرفق<br />المصدر: أم بي للهندسةM.B<br />مع الأخذ في الإعتبار حقوق الأقلية<br /><img style=\"vertical-align: middle;padding:3px;\" src=\"/images/pdf.gif\"> <a href=\"/downloads/Bulletins/348165_1.pdf\" target=\"_blank\">بيان من الشركة باللغة العربية والإنجليزية (513 KB)</a>",
+        "section": "Financial Results                                 ",
+        "sectionArabic": "النتائج المالية                                   ",
+        "secId": 6,
+        "material": null,
+        "egx": 0,
+        "isin": "EGS221V1C015",
+        "companyName": "أم بي للهندسةM.B",
+        "companyNameArabic": "M.B Engineering",
+        "sectorId": 8,
+        "attachments": []
+      },
+      {
+        "code": 298696,
+        "dateStamp": "2026-11-29T09:55:52",
+        "heading": "East Delta Flour Mills (EDFM.CA) - Decisions of the BoD Meeting ",
+        "content": "Company: East Delta Flour Mills<br />Symbols: EGS30351C018<br />Reuters: EDFM.CA<br />Content: <br />Decisions of the Board of Directors' meeting held on 28/11/2026.<br /><br /><img style=\"vertical-align: middle;padding:3px;\" src=\"/images/pdf.gif\"> <a href=\"/downloads/Bulletins/348164_1.pdf\" target=\"_blank\">Decisions of the BoD Meeting  (135 KB)</a>",
+        "headingArabic": "مطاحن شرق الدلتا (EDFM.CA) - قرارات مجلس إدارة الشركة ",
+        "contentArabic": "اسم الشركة: مطاحن شرق الدلتا<br />كود الترقيم الدولي: EGS30351C018<br />كود رويترز: EDFM.CA<br />مضمون الإعلان : <br />قرارات مجلس إدارة الشركة بجلسته المنعقدة بتاريخ 28/11/2026.<br /><br /><img style=\"vertical-align: middle;padding:3px;\" src=\"/images/pdf.gif\"> <a href=\"/downloads/Bulletins/348164_1.pdf\" target=\"_blank\">قرارات مجلس إدارة الشركة (135 KB)</a>",
+        "section": "General                                           ",
+        "sectionArabic": "الأخبار العامة                                    ",
+        "secId": 3,
+        "material": null,
+        "egx": 0,
+        "isin": "EGS30351C018",
+        "companyName": "مطاحن شرق الدلتا",
+        "companyNameArabic": "East Delta Flour Mills",
+        "sectorId": 19,
+        "attachments": []
+      },
+      {
+        "code": 298695,
+        "dateStamp": "2026-11-29T09:52:47",
+        "heading": "M.B Engineering (MBEG.CA) - Minutes of the BoD Meeting ",
+        "content": "Company: M.B Engineering<br />Symbols: EGS221V1C015<br />Reuters: MBEG.CA<br />Content: <br />Minutes of the Board of Directors' meeting held on 26/11/2026.<br /><br /><img style=\"vertical-align: middle;padding:3px;\" src=\"/images/pdf.gif\"> <a href=\"/downloads/Bulletins/348163_1.pdf\" target=\"_blank\">Minutes of the BoD Meeting  (2,829 KB)</a><br /><img style=\"vertical-align: middle;padding:3px;\" src=\"/images/pdf.gif\"> <a href=\"/downloads/Bulletins/348163_2.pdf\" target=\"_blank\">Minutes of the Audit, Corporates Governance & Risk Committee Meeting (1,349 KB)</a>",
+        "headingArabic": "أم بي للهندسةM.B (MBEG.CA) - محضر اجتماع مجلس إدارة الشركة ",
+        "contentArabic": "اسم الشركة: أم بي للهندسةM.B<br />كود الترقيم الدولي: EGS221V1C015<br />كود رويترز: MBEG.CA<br />مضمون الإعلان : <br />محضر اجتماع مجلس إدارة الشركة بجلسته المنعقدة بتاريخ 26/11/2026.<br /><br /><img style=\"vertical-align: middle;padding:3px;\" src=\"/images/pdf.gif\"> <a href=\"/downloads/Bulletins/348163_1.pdf\" target=\"_blank\">محضر مجلس إدارة الشركة  (2,829 KB)</a><br /><img style=\"vertical-align: middle;padding:3px;\" src=\"/images/pdf.gif\"> <a href=\"/downloads/Bulletins/348163_2.pdf\" target=\"_blank\">محضر اجتماع لجنة المراجعة والحوكمة والمخاطر  (1,349 KB)</a>",
+        "section": "General                                           ",
+        "sectionArabic": "الأخبار العامة                                    ",
+        "secId": 3,
+        "material": null,
+        "egx": 0,
+        "isin": "EGS221V1C015",
+        "companyName": "أم بي للهندسةM.B",
+        "companyNameArabic": "M.B Engineering",
+        "sectorId": 8,
+        "attachments": []
+      },
+      {
+        "code": 298694,
+        "dateStamp": "2026-11-29T09:47:52",
+        "heading": "Release from Madinet Masr For Housing and Development (MASR.CA) Concerning the Purchase of Treasury Stocks",
+        "content": "Company: Madinet Masr For Housing and Development <br />Symbols: EGS65571C019<br />Reuters: MASR.CA<br />Content: <br />Release from the company concerning the purchase of treasury stocks on 26/11/2026 trading session.<br /><img style=\"vertical-align: middle;padding:3px;\" src=\"/images/pdf.gif\"> <a href=\"/downloads/Bulletins/348162_1.pdf\" target=\"_blank\">Release from the Company in Arabic & English (25 KB)</a>",
+        "headingArabic": "بيان من مدينة مصر للاسكان والتعمير (MASR.CA) بشأن شراء أسهم خزينة ",
+        "contentArabic": "اسم الشركة: مدينة مصر للاسكان والتعمير <br />كود الترقيم الدولي: EGS65571C019<br />كود رويترز: MASR.CA<br />مضمون الإعلان :<br />بيان من الشركة بشأن شراء أسهم خزينة بجلسة 26/11/2026.<br /><img style=\"vertical-align: middle;padding:3px;\" src=\"/images/pdf.gif\"> <a href=\"/downloads/Bulletins/348162_1.pdf\" target=\"_blank\">بيان من الشركة باللغة العربية والإنجليزية (25 KB)</a>",
+        "section": "Insider Trading Executions/Treasury Stocks        ",
+        "sectionArabic": "تعاملات أعضاء الشركات وأسهم الخزينة               ",
+        "secId": 7,
+        "material": null,
+        "egx": 0,
+        "isin": "EGS65571C019",
+        "companyName": "مدينة مصر للاسكان والتعمير",
+        "companyNameArabic": "Madinet Masr For Housing and Development",
+        "sectorId": 11,
+        "attachments": []
+      },
+      {
         "code": 298693,
         "dateStamp": "2026-11-29T09:37:47",
         "heading": "Release from Contact Financial Holding (CNFN.CA) Concerning the Board of Directors & the Executive Managers ",
@@ -9528,78 +9636,6 @@
         "companyName": "كرستمارك للمقاولات والتطوير العقاري",
         "companyNameArabic": "Creast Mark For Contracting And Real Estate Development",
         "sectorId": 25,
-        "attachments": []
-      },
-      {
-        "code": 298673,
-        "dateStamp": "2026-11-26T14:13:14",
-        "heading": "Remco for Touristic Villages Construction (RTVC.CA) - Minutes of the Board of Directors' Meeting ",
-        "content": "Company: Remco for Touristic Villages Construction<br />Symbols: EGS70271C019<br />Reuters: RTVC.CA<br />Content: <br />Minutes of the Board of Directors' meeting held on 25/11/2026.<br /><br /><img style=\"vertical-align: middle;padding:3px;\" src=\"/images/pdf.gif\"> <a href=\"/downloads/Bulletins/348138_1.pdf\" target=\"_blank\">The BoD Meeting Minutes (1,567 KB)</a>",
-        "headingArabic": " رمكو لانشاء القرى السياحيه (RTVC.CA) - محضر اجتماع مجلس إدارة الشركة ",
-        "contentArabic": "اسم الشركة: رمكو لانشاء القرى السياحيه<br />كود الترقيم الدولي: EGS70271C019<br />كود رويترز: RTVC.CA<br />مضمون الاعلان : <br />محضر اجتماع مجلس إدارة الشركة بجلسته المنعقدة بتاريخ 25/11/2026. <br /><br /><img style=\"vertical-align: middle;padding:3px;\" src=\"/images/pdf.gif\"> <a href=\"/downloads/Bulletins/348138_1.pdf\" target=\"_blank\">محضر اجتماع مجلس إدارة الشركة (1,567 KB)</a>",
-        "section": "General                                           ",
-        "sectionArabic": "الأخبار العامة                                    ",
-        "secId": 3,
-        "material": null,
-        "egx": 0,
-        "isin": "EGS70271C019",
-        "companyName": "رمكو لانشاء القرى السياحيه",
-        "companyNameArabic": "Remco for Touristic Villages Construction",
-        "sectorId": 16,
-        "attachments": []
-      },
-      {
-        "code": 298672,
-        "dateStamp": "2026-11-26T14:02:52",
-        "heading": "El Nasr Clothes & Textiles (Kabo) (KABO.CA) - Decisions of the Board of Directors ",
-        "content": "Company: El Nasr Clothes & Textiles (Kabo)<br />Symbols: EGS33061C010<br />Reuters: KABO.CA<br />Content: <br />Decisions of the Board of Directors' meeting held on 25/11/2026 and the consolidated company's unaudited financial indicators for the period ending on 31/12/2025 ، 31/03/2026.<br /><br /><img style=\"vertical-align: middle;padding:3px;\" src=\"/images/pdf.gif\"> <a href=\"/downloads/Bulletins/348137_1.pdf\" target=\"_blank\">The BoD Decisions  (1,422 KB)</a><br /><img style=\"vertical-align: middle;padding:3px;\" src=\"/images/pdf.gif\"> <a href=\"/downloads/Bulletins/348137_2.pdf\" target=\"_blank\">The Audit Committee Report  (440 KB)</a>",
-        "headingArabic": " النصر للملابس والمنسوجات - كابو (KABO.CA) - قرارات مجلس إدارة الشركة ",
-        "contentArabic": "اسم الشركة: النصر للملابس والمنسوجات - كابو<br />كود الترقيم الدولي: EGS33061C010<br />كود رويترز: KABO.CA<br />مضمون الاعلان : <br />قرارات مجلس إدارة الشركة بجلسته المنعقدة بتاريخ 25/11/2026 والمتضمن مؤشرات نتائج الأعمال غير المدققة المجمعة عن الفترة المنتهية في 31/12/2025 ، 31/03/2026. <br /><br /><img style=\"vertical-align: middle;padding:3px;\" src=\"/images/pdf.gif\"> <a href=\"/downloads/Bulletins/348137_1.pdf\" target=\"_blank\">قرارات مجلس الإدارة (1,422 KB)</a><br /><img style=\"vertical-align: middle;padding:3px;\" src=\"/images/pdf.gif\"> <a href=\"/downloads/Bulletins/348137_2.pdf\" target=\"_blank\">تقرير لجنة المراجعة (440 KB)</a>",
-        "section": "General                                           ",
-        "sectionArabic": "الأخبار العامة                                    ",
-        "secId": 3,
-        "material": null,
-        "egx": 0,
-        "isin": "EGS33061C010",
-        "companyName": "النصر للملابس والمنسوجات - كابو",
-        "companyNameArabic": "El Nasr Clothes & Textiles (Kabo)",
-        "sectorId": 26,
-        "attachments": []
-      },
-      {
-        "code": 298671,
-        "dateStamp": "2026-11-26T13:54:33",
-        "heading": "Remco for Touristic Villages Construction (RTVC.CA) - Minutes of the Board of Directors' Meeting ",
-        "content": "Company: Remco for Touristic Villages Construction<br />Symbols: EGS70271C019<br />Reuters: RTVC.CA<br />Content:<br />Minutes of the Board of Directors' meeting held on 15/11/2026. <br /><br /><img style=\"vertical-align: middle;padding:3px;\" src=\"/images/pdf.gif\"> <a href=\"/downloads/Bulletins/348136_1.pdf\" target=\"_blank\">The BoD Meeting Minutes (1,024 KB)</a>",
-        "headingArabic": " رمكو لانشاء القرى السياحيه (RTVC.CA) - محضر اجتماع مجلس إدارة الشركة ",
-        "contentArabic": "اسم الشركة: رمكو لانشاء القرى السياحيه<br />كود الترقيم الدولي: EGS70271C019<br />كود رويترز: RTVC.CA<br />مضمون الاعلان : <br />محضر اجتماع مجلس إدارة الشركة بجلسته المنعقدة بتاريخ 15/11/2026. <br /><br /><img style=\"vertical-align: middle;padding:3px;\" src=\"/images/pdf.gif\"> <a href=\"/downloads/Bulletins/348136_1.pdf\" target=\"_blank\">محضر مجلس إدارة الشركة  (1,024 KB)</a>",
-        "section": "General                                           ",
-        "sectionArabic": "الأخبار العامة                                    ",
-        "secId": 3,
-        "material": null,
-        "egx": 0,
-        "isin": "EGS70271C019",
-        "companyName": "رمكو لانشاء القرى السياحيه",
-        "companyNameArabic": "Remco for Touristic Villages Construction",
-        "sectorId": 16,
-        "attachments": []
-      },
-      {
-        "code": 298670,
-        "dateStamp": "2026-11-26T13:44:46",
-        "heading": "Release from Egyptian Real Estate Group (AREH.CA) Concerning a Lawsuits",
-        "content": "Company: Egyptian Real Estate Group - Release from the company <br />Symbols: EGS65211C012<br />Reuters: AREH.CA<br />Content: <br />With reference to the announcement published on the trading screens on 01/11/2026 regarding Case No. 117 of Year 19 (Grievances)—for which a hearing is scheduled for 25/11/2026 ،a release has been received from the company.<br /><img style=\"vertical-align: middle;padding:3px;\" src=\"/images/pdf.gif\"> <a href=\"/downloads/Bulletins/348135_1.pdf\" target=\"_blank\">Release from the Company  (619 KB)</a>",
-        "headingArabic": "بيان من المجموعه المصريه العقاريه (AREH.CA) بخصوص دعوى قضائية ",
-        "contentArabic": "اسم الشركة: المجموعه المصريه العقاريه <br />كود الترقيم الدولي: EGS65211C012<br />كود رويترز: AREH.CA<br />مضمون الاعلان :<br />بالإشارة إلي الإعلان المنشور على شاشات التداول بتاريخ 01/11/2026 بخصوص الدعوى رقم 117 لسنة 19 ق تظلمات , والمحدد لها جلسة 25/11/2026 ، ورد بيان من الشركة. <br /><img style=\"vertical-align: middle;padding:3px;\" src=\"/images/pdf.gif\"> <a href=\"/downloads/Bulletins/348135_1.pdf\" target=\"_blank\">بيان من الشركة  (619 KB)</a>",
-        "section": "General                                           ",
-        "sectionArabic": "الأخبار العامة                                    ",
-        "secId": 3,
-        "material": null,
-        "egx": 0,
-        "isin": "EGS65211C012",
-        "companyName": "المجموعه المصريه العقاريه",
-        "companyNameArabic": "Egyptian Real Estate Group",
-        "sectorId": 11,
         "attachments": []
       }
     ],
