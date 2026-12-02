@@ -1,10 +1,10 @@
 {
   "source": "https://beta.egx.com.eg",
-  "lastUpdated": "2026-12-02 09:49:12 AM",
+  "lastUpdated": "2026-12-02 10:01:18 AM",
   "marketStatus": {
-    "status": "Closed",
-    "status_ar": "مغلق",
-    "statusDate": "2026-12-02T09:49:07"
+    "status": "Open",
+    "status_ar": "مفتوح",
+    "statusDate": "2026-12-02T10:01:12"
   },
   "indices": {
     "EGX30": null,
@@ -15,55 +15,91 @@
   "indexCharts": {
     "EGX30": {
       "live": {
-        "change": 0,
-        "changePer": 0,
-        "high": 51439.54,
-        "close": 51439.54,
+        "change": 10.86,
+        "changePer": 0.021112163911263592,
+        "high": 51450.4,
+        "close": 51450.4,
         "open": 51439.54,
-        "low": 51439.54,
-        "ytdPercent": 22.9759,
+        "low": 51363.14,
+        "ytdPercent": 23.0018,
         "date": "2026-12-02T00:00:00"
       },
-      "points": []
+      "points": [
+        {
+          "time": "2026-12-02T09:58:00",
+          "value": 51439.54
+        },
+        {
+          "time": "2026-12-02T10:00:00",
+          "value": 51440.18
+        }
+      ]
     },
     "SHARIAH": {
       "live": {
-        "change": 0,
-        "changePer": 0,
-        "high": 6211.53,
-        "close": 6211.53,
+        "change": 3.92,
+        "changePer": 0.06310844510128745,
+        "high": 6215.45,
+        "close": 6215.45,
         "open": 6211.53,
-        "low": 6211.53,
-        "ytdPercent": 35.0988,
+        "low": 6197.99,
+        "ytdPercent": 35.184,
         "date": "2026-12-02T00:00:00"
       },
-      "points": []
+      "points": [
+        {
+          "time": "2026-12-02T09:58:00",
+          "value": 6211.53
+        },
+        {
+          "time": "2026-12-02T10:00:00",
+          "value": 6212.38
+        }
+      ]
     },
     "EGX70": {
       "live": {
-        "change": 0,
-        "changePer": 0,
+        "change": -19.06,
+        "changePer": -0.10727669169039024,
         "high": 17767.14,
-        "close": 17767.14,
+        "close": 17748.08,
         "open": 17767.14,
-        "low": 17767.14,
-        "ytdPercent": 35.3653,
+        "low": 17738.75,
+        "ytdPercent": 35.2201,
         "date": "2026-12-02T00:00:00"
       },
-      "points": []
+      "points": [
+        {
+          "time": "2026-12-02T09:58:00",
+          "value": 17767.14
+        },
+        {
+          "time": "2026-12-02T10:00:00",
+          "value": 17767.14
+        }
+      ]
     },
     "EGX100": {
       "live": {
-        "change": 0,
-        "changePer": 0,
+        "change": -14.12,
+        "changePer": -0.05966264408613055,
         "high": 23666.4,
-        "close": 23666.4,
+        "close": 23652.28,
         "open": 23666.4,
-        "low": 23666.4,
-        "ytdPercent": 35.8118,
+        "low": 23633.09,
+        "ytdPercent": 35.7308,
         "date": "2026-12-02T00:00:00"
       },
-      "points": []
+      "points": [
+        {
+          "time": "2026-12-02T09:58:00",
+          "value": 23666.4
+        },
+        {
+          "time": "2026-12-02T10:00:00",
+          "value": 23666.4
+        }
+      ]
     }
   },
   "constituents": {
@@ -9243,6 +9279,60 @@
   "news": {
     "disclosure": [
       {
+        "code": 298962,
+        "dateStamp": "2026-12-02T10:00:59",
+        "heading": "MISR INTERCONTINENTAL FOR GRANITE & MARBLE (EGY-STON) (MISR.CA) Reports its Financial Results for the Period from 01/01/2026 to 30/09/2026 (SMEs Market) ",
+        "content": "Company Name: MISR INTERCONTINENTAL FOR GRANITE & MARBLE (EGY-STON)<br />ISIN Code: EGS3C4P1C011<br />Currency: Egyptian Pound<br />F/S  Period: From 01/01/2026 to 30/09/2026<br />Net loss: 292,042 <br />F/S  Period: From 01/01/2025 to 30/09/2025<br />Net Comparative loss: 298,466  <br />Audit Status: Reviewed<br />Source: MISR INTERCONTINENTAL FOR GRANITE & MARBLE (EGY-STON)",
+        "headingArabic": "مصر انتركوننتال لصناعة الجرانيت والرخام (ايجى ستون) (MISR.CA) تعلن نتائج أعمالها  عن الفترة: من 01/01/2026 إلى 30/09/2026 (سوق الشركات الصغيرة والمتوسطة)",
+        "contentArabic": "اسم الشركة: مصر انتركوننتال لصناعة الجرانيت والرخام (ايجى ستون)<br />كود الترقيم الدولي: EGS3C4P1C011<br />العملة: جنيه مصرى<br />القوائم المالية  عن الفترة: من 01/01/2026 إلى 30/09/2026<br />صافي الخسارة: 292,042 <br />أرقام المقارنة  عن الفترة: من 01/01/2025 إلى 30/09/2025<br />صافي الخسارة لفترة المقارنة: 298,466 <br />تقرير فحص محدود: مرفق<br />المصدر: مصر انتركوننتال لصناعة الجرانيت والرخام (ايجى ستون)",
+        "section": "Financial Results                                 ",
+        "sectionArabic": "النتائج المالية                                   ",
+        "secId": 6,
+        "material": null,
+        "egx": 0,
+        "isin": "EGS3C4P1C011",
+        "companyName": null,
+        "companyNameArabic": null,
+        "sectorId": null,
+        "attachments": []
+      },
+      {
+        "code": 298960,
+        "dateStamp": "2026-12-02T09:57:57",
+        "heading": "MISR INTERCONTINENTAL FOR GRANITE & MARBLE (EGY-STON) (MISR.CA) - Minutes of the BoD Meeting (SMEs Market)",
+        "content": "Company: MISR INTERCONTINENTAL FOR GRANITE & MARBLE (EGY-STON)<br />Symbols: EGS3C4P1C011<br />Reuters: MISR.CA<br />Content: <br />Minutes of the Board of Directors' meeting held on 01/12/2026.<br /><br /><img style=\"vertical-align: middle;padding:3px;\" src=\"/images/pdf.gif\"> <a href=\"/downloads/Bulletins/348338_1.pdf\" target=\"_blank\">Minutes of the BoD Meeting  (2,558 KB)</a>",
+        "headingArabic": "مصر انتركوننتال لصناعة الجرانيت والرخام (ايجى ستون) (MISR.CA) - محضر اجتماع مجلس إدارة الشركة (سوق الشركات الصغيرة والمتوسطة)",
+        "contentArabic": "اسم الشركة: مصر انتركوننتال لصناعة الجرانيت والرخام (ايجى ستون)<br />كود الترقيم الدولي: EGS3C4P1C011<br />كود رويترز: MISR.CA<br />مضمون الإعلان : <br />محضر اجتماع مجلس إدارة الشركة بجلسته المنعقدة بتاريخ 01/12/2026.<br /><br /><img style=\"vertical-align: middle;padding:3px;\" src=\"/images/pdf.gif\"> <a href=\"/downloads/Bulletins/348338_1.pdf\" target=\"_blank\">محضر اجتماع مجلس إدارة الشركة (2,558 KB)</a>",
+        "section": "General                                           ",
+        "sectionArabic": "الأخبار العامة                                    ",
+        "secId": 3,
+        "material": null,
+        "egx": 0,
+        "isin": "EGS3C4P1C011",
+        "companyName": null,
+        "companyNameArabic": null,
+        "sectorId": null,
+        "attachments": []
+      },
+      {
+        "code": 298959,
+        "dateStamp": "2026-12-02T09:54:29",
+        "heading": "Release from Madinet Masr For Housing and Development (MASR.CA) Regarding the Purchase of Treasury Stocks ",
+        "content": "Company: Madinet Masr For Housing and Development <br />Symbols: EGS65571C019<br />Reuters: MASR.CA<br />Content: <br />Release from the company regarding the purchase of treasury stocks on 01/12/2026 trading session.<br /><img style=\"vertical-align: middle;padding:3px;\" src=\"/images/pdf.gif\"> <a href=\"/downloads/Bulletins/348336_1.pdf\" target=\"_blank\">Release from the Company in Arabic & English (111 KB)</a>",
+        "headingArabic": "بيان من مدينة مصر للاسكان والتعمير (MASR.CA) بشأن شراء أسهم خزينة ",
+        "contentArabic": "اسم الشركة: مدينة مصر للاسكان والتعمير <br />كود الترقيم الدولي: EGS65571C019<br />كود رويترز: MASR.CA<br />مضمون الإعلان :<br />بيان من الشركة بشأن شراء أسهم خزينة بجلسة 01/12/2026.<br /><img style=\"vertical-align: middle;padding:3px;\" src=\"/images/pdf.gif\"> <a href=\"/downloads/Bulletins/348336_1.pdf\" target=\"_blank\">بيان من الشركة باللغة العربية والإنجليزية (111 KB)</a>",
+        "section": "Insider Trading Executions/Treasury Stocks        ",
+        "sectionArabic": "تعاملات أعضاء الشركات وأسهم الخزينة               ",
+        "secId": 7,
+        "material": null,
+        "egx": 0,
+        "isin": "EGS65571C019",
+        "companyName": "مدينة مصر للاسكان والتعمير",
+        "companyNameArabic": "Madinet Masr For Housing and Development",
+        "sectorId": 11,
+        "attachments": []
+      },
+      {
         "code": 298958,
         "dateStamp": "2026-12-02T09:46:32",
         "heading": "Release from Edita Food Industries S.A.E (EFID.CA) Concerning the Board of Directors & the Executive Managers ",
@@ -9545,60 +9635,6 @@
         "isin": "EGB692C1S341",
         "companyName": "سندات المصرية للتوريق اصدار الحادي عشر شريحة ج فبراير2027",
         "companyNameArabic": "Egyptian Co For Securitizatin 11th Issue Tran C Feb 2027",
-        "sectorId": null,
-        "attachments": []
-      },
-      {
-        "code": 298939,
-        "dateStamp": "2026-12-01T12:09:43",
-        "heading": "Egyptian Co For Securitizatin 11th Issue Tranche D Jan 2028 (EGECSE11D=CA) Declares Bond Dividends for Coupon No. (59) ",
-        "content": "Issuer Name : Egyptian Co For Securitizatin 11th Issue Tranche D Jan 2028<br />ISIN Code : EGB692C1S358<br />Reuters Code : EGECSE11D=CA<br />Interest Type : Floating<br />Coupon Interest : 21.7% <br />Coupon Amount : EGP 1.7835616438<br />Coupon Number : 59<br />Coupon Date : 09/12/2026<br />Coupon Payment Date : 10/12/2026<br />",
-        "headingArabic": "سندات المصرية للتوريق إصدار الحادي عشر شريحة د يناير 2028 (EGECSE11D=CA) يعلن عن توزيع كوبون السند رقم (59)",
-        "contentArabic": "المصدر : سندات المصرية للتوريق إصدار الحادي عشر شريحة د يناير 2028<br />كود الترقيم الدولي : EGB692C1S358<br />كود رويتيرز : EGECSE11D=CA<br />نوع الفائدة : متغيرة<br />معدل فائدة الكوبون : 21.7% <br />قيمة الكوبون : 1.7835616438 جم للسند<br />رقم الكوبون : 59<br />تاريخ الإستحقاق : 09/12/2026<br />تاريخ الصرف : 10/12/2026<br />",
-        "section": "General                                           ",
-        "sectionArabic": "الأخبار العامة                                    ",
-        "secId": 3,
-        "material": null,
-        "egx": 0,
-        "isin": "EGB692C1S358",
-        "companyName": "سندات المصرية للتوريق اصدار الحادي عشر شريحة د يناير2028",
-        "companyNameArabic": "Egyptian Co For Securitizatin 11th Issue Tran D Jan 2028",
-        "sectorId": null,
-        "attachments": []
-      },
-      {
-        "code": 298938,
-        "dateStamp": "2026-12-01T12:07:35",
-        "heading": "Egyptian Co. For Securitization 13th Iss Tranche B Feb 2027 (EGBECSC13BCV) Declares Bond Dividends for Coupon No. (35) ",
-        "content": "Issuer Name : Egyptian Co. For Securitization 13th Iss Tranche B Feb 2027<br />ISIN Code : EGB692C1S432<br />Reuters Code : EGBECSC13BCV<br />Interest Type : Floating<br />Coupon Interest : 21.6% <br />Coupon Amount : EGP 0.2886951172<br />Coupon Number : 35<br />Coupon Date : 09/12/2026<br />Coupon Payment Date : 10/12/2026<br />Notes :  <br />Bond Redemption: EGP 4.5841128288 <br />",
-        "headingArabic": "سندات المصرية للتوريق إصدار ثالث عشر شريحة ب فبراير 2027 (EGBECSC13BCV) يعلن عن توزيع كوبون السند رقم (35)",
-        "contentArabic": "المصدر : سندات المصرية للتوريق إصدار ثالث عشر شريحة ب فبراير 2027<br />كود الترقيم الدولي : EGB692C1S432<br />كود رويتيرز : EGBECSC13BCV<br />نوع الفائدة : متغيرة<br />معدل فائدة الكوبون : 21.6% <br />قيمة الكوبون : 0.2886951172 جم للسند<br />رقم الكوبون : 35<br />تاريخ الإستحقاق : 09/12/2026<br />تاريخ الصرف : 10/12/2026<br />ملاحظات :  <br />الإستهلاك من أصل السند : 4.5841128288 جم<br />",
-        "section": "General                                           ",
-        "sectionArabic": "الأخبار العامة                                    ",
-        "secId": 3,
-        "material": null,
-        "egx": 0,
-        "isin": "EGB692C1S432",
-        "companyName": "سندات المصرية للتوريق اصدار ثالث عشر  شريحة ب فبراير 2027ع م",
-        "companyNameArabic": "Egyptian Co. For Securitization 13th Iss Tran B Feb 2027 V R",
-        "sectorId": null,
-        "attachments": []
-      },
-      {
-        "code": 298937,
-        "dateStamp": "2026-12-01T12:05:27",
-        "heading": "Egyptian Co. For Securitization 13th Iss Tranche C May 2028 (EGBECSC13CCV) Declares Bond Dividends for Coupon No. (35) ",
-        "content": "Issuer Name : Egyptian Co. For Securitization 13th Iss Tranche C May 2028<br />ISIN Code : EGB692C1S440<br />Reuters Code : EGBECSC13CCV<br />Interest Type : Floating<br />Coupon Interest : 21.7% <br />Coupon Amount : EGP 1.7780863973<br />Coupon Number : 35<br />Coupon Date : 09/12/2026<br />Coupon Payment Date : 10/12/2026<br />",
-        "headingArabic": "سندات المصرية للتوريق إصدار ثالث عشر الشريحة ج مايو 2028 (EGBECSC13CCV) يعلن عن توزيع كوبون السند رقم (35)",
-        "contentArabic": "المصدر : سندات المصرية للتوريق إصدار ثالث عشر الشريحة ج مايو 2028<br />كود الترقيم الدولي : EGB692C1S440<br />كود رويتيرز : EGBECSC13CCV<br />نوع الفائدة : متغيرة<br />معدل فائدة الكوبون : 21.7% <br />قيمة الكوبون : 1.7780863973 جم للسند<br />رقم الكوبون : 35<br />تاريخ الإستحقاق : 09/12/2026<br />تاريخ الصرف : 10/12/2026<br />",
-        "section": "General                                           ",
-        "sectionArabic": "الأخبار العامة                                    ",
-        "secId": 3,
-        "material": null,
-        "egx": 0,
-        "isin": "EGB692C1S440",
-        "companyName": "سندات المصرية للتوريق اصدار ثالث عشر الشريحة ج مايو 2028ع م",
-        "companyNameArabic": "Egyptian Co. For Securitization 13th Iss Tran C May 2028 V R",
         "sectorId": null,
         "attachments": []
       }
