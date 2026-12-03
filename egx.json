@@ -1,10 +1,10 @@
 {
   "source": "https://beta.egx.com.eg",
-  "lastUpdated": "2026-12-03 09:46:19 AM",
+  "lastUpdated": "2026-12-03 10:01:14 AM",
   "marketStatus": {
-    "status": "Closed",
-    "status_ar": "مغلق",
-    "statusDate": "2026-12-03T09:46:15"
+    "status": "Open",
+    "status_ar": "مفتوح",
+    "statusDate": "2026-12-03T10:01:11"
   },
   "indices": {
     "EGX30": null,
@@ -15,55 +15,91 @@
   "indexCharts": {
     "EGX30": {
       "live": {
-        "change": 0,
-        "changePer": 0,
-        "high": 51108.51,
-        "close": 51108.51,
+        "change": 98.55,
+        "changePer": 0.19282503050861785,
+        "high": 51207.66,
+        "close": 51207.06,
         "open": 51108.51,
         "low": 51108.51,
-        "ytdPercent": 22.1845,
+        "ytdPercent": 22.4201,
         "date": "2026-12-03T00:00:00"
       },
-      "points": []
+      "points": [
+        {
+          "time": "2026-12-03T09:58:00",
+          "value": 51108.51
+        },
+        {
+          "time": "2026-12-03T10:00:00",
+          "value": 51207.66
+        }
+      ]
     },
     "SHARIAH": {
       "live": {
-        "change": 0,
-        "changePer": 0,
-        "high": 6154.59,
-        "close": 6154.59,
+        "change": 13.94,
+        "changePer": 0.22649762209992866,
+        "high": 6168.6,
+        "close": 6168.53,
         "open": 6154.59,
-        "low": 6154.59,
-        "ytdPercent": 33.8603,
+        "low": 6154.54,
+        "ytdPercent": 34.1635,
         "date": "2026-12-03T00:00:00"
       },
-      "points": []
+      "points": [
+        {
+          "time": "2026-12-03T09:58:00",
+          "value": 6154.59
+        },
+        {
+          "time": "2026-12-03T10:00:00",
+          "value": 6168.6
+        }
+      ]
     },
     "EGX70": {
       "live": {
-        "change": 0,
-        "changePer": 0,
-        "high": 17587.43,
-        "close": 17587.43,
+        "change": 3.37,
+        "changePer": 0.01916141244058967,
+        "high": 17590.8,
+        "close": 17590.8,
         "open": 17587.43,
         "low": 17587.43,
-        "ytdPercent": 33.9961,
+        "ytdPercent": 34.0218,
         "date": "2026-12-03T00:00:00"
       },
-      "points": []
+      "points": [
+        {
+          "time": "2026-12-03T09:58:00",
+          "value": 17587.43
+        },
+        {
+          "time": "2026-12-03T10:00:00",
+          "value": 17590.8
+        }
+      ]
     },
     "EGX100": {
       "live": {
-        "change": 0,
-        "changePer": 0,
-        "high": 23464.47,
-        "close": 23464.47,
+        "change": 10.59,
+        "changePer": 0.04513206562943889,
+        "high": 23475.19,
+        "close": 23475.06,
         "open": 23464.47,
         "low": 23464.47,
-        "ytdPercent": 34.653,
+        "ytdPercent": 34.7138,
         "date": "2026-12-03T00:00:00"
       },
-      "points": []
+      "points": [
+        {
+          "time": "2026-12-03T09:58:00",
+          "value": 23464.47
+        },
+        {
+          "time": "2026-12-03T10:00:00",
+          "value": 23475.19
+        }
+      ]
     }
   },
   "constituents": {
@@ -9243,6 +9279,78 @@
   "news": {
     "disclosure": [
       {
+        "code": 299030,
+        "dateStamp": "2026-12-03T09:59:23",
+        "heading": "Maridive & oil services (MOIL.CA) Reports its Financial Results (Standalone) for the Period from 01/01/2026 to 30/09/2026 ",
+        "content": "Company Name: Maridive & oil services<br />ISIN Code: EGS44012C010<br />Currency: US Dollar<br />F/S (Standalone) Period: From 01/01/2026 to 30/09/2026<br />Net profit: 8,316,612 <br />F/S (Standalone) Period: From 01/01/2025 to 30/09/2025<br />Net Comparative loss: 20,983,111  <br />Audit Status: Reviewed<br />Source: Maridive & oil services",
+        "headingArabic": "الخدمات الملاحية والبترولية  - ماريديف (MOIL.CA) تعلن نتائج أعمالها المستقلة عن الفترة: من 01/01/2026 إلى 30/09/2026 ",
+        "contentArabic": "اسم الشركة: الخدمات الملاحية والبترولية  - ماريديف<br />كود الترقيم الدولي: EGS44012C010<br />العملة: دولار أمريكى<br />القوائم المالية المستقلة  عن الفترة: من 01/01/2026 إلى 30/09/2026<br />صافي الربح: 8,316,612 <br />أرقام المقارنة المستقلة  عن الفترة: من 01/01/2025 إلى 30/09/2025<br />صافي الخسارة لفترة المقارنة: 20,983,111 <br />تقرير فحص محدود: مرفق<br />المصدر: الخدمات الملاحية والبترولية  - ماريديف",
+        "section": "Financial Results                                 ",
+        "sectionArabic": "النتائج المالية                                   ",
+        "secId": 6,
+        "material": null,
+        "egx": 0,
+        "isin": "EGS44012C010",
+        "companyName": "الخدمات الملاحية والبترولية  - ماريديف",
+        "companyNameArabic": "Maridive & oil services",
+        "sectorId": 20,
+        "attachments": []
+      },
+      {
+        "code": 299028,
+        "dateStamp": "2026-12-03T09:56:19",
+        "heading": "Maridive & oil services (MOIL.CA) Reports its Financial Results (Consolidated) for the Period from 01/01/2026 to 30/09/2026 ",
+        "content": "Company Name: Maridive & oil services<br />ISIN Code: EGS44012C010<br />Currency: US Dollar<br />F/S (Consolidated) Period: From 01/01/2026 to 30/09/2026<br />Net profit: 73,113,858 <br />F/S (Consolidated) Period: From 01/01/2025 to 30/09/2025<br />Net Comparative profit: 35,678,396  <br />Audit Status: Reviewed<br />Source: Maridive & oil services<br />Taking minority rights into consideration",
+        "headingArabic": "الخدمات الملاحية والبترولية  - ماريديف (MOIL.CA) تعلن نتائج أعمالها المجمعة عن الفترة: من 01/01/2026 إلى 30/09/2026 ",
+        "contentArabic": "اسم الشركة: الخدمات الملاحية والبترولية  - ماريديف<br />كود الترقيم الدولي: EGS44012C010<br />العملة: دولار أمريكى<br />القوائم المالية المجمعة عن الفترة: من 01/01/2026 إلى 30/09/2026<br />صافي الربح: 73,113,858 <br />أرقام المقارنة المجمعة عن الفترة: من 01/01/2025 إلى 30/09/2025<br />صافي الربح لفترة المقارنة: 35,678,396 <br />تقرير فحص محدود: مرفق<br />المصدر: الخدمات الملاحية والبترولية  - ماريديف<br />مع الأخذ في الإعتبار حقوق الأقلية",
+        "section": "Financial Results                                 ",
+        "sectionArabic": "النتائج المالية                                   ",
+        "secId": 6,
+        "material": null,
+        "egx": 0,
+        "isin": "EGS44012C010",
+        "companyName": "الخدمات الملاحية والبترولية  - ماريديف",
+        "companyNameArabic": "Maridive & oil services",
+        "sectorId": 20,
+        "attachments": []
+      },
+      {
+        "code": 299026,
+        "dateStamp": "2026-12-03T09:53:28",
+        "heading": "Release from Egyptians Real Estate Fund Certificates (EGREF.CA) Concerning the Board of Directors & the Executive Managers ",
+        "content": "Company: Egyptians Real Estate Fund Certificates <br />Symbols: EGS694B1C017<br />Reuters: EGREF.CA<br />Content: <br />Release from the company concerning the Board of Directors & the Executive Managers.<br /><img style=\"vertical-align: middle;padding:3px;\" src=\"/images/pdf.gif\"> <a href=\"/downloads/Bulletins/348402_1.pdf\" target=\"_blank\">Release from the Company (1,324 KB)</a>",
+        "headingArabic": "بيان من وثائق شركة صندوق استثمار المصريين للاستثمار العقارى (EGREF.CA) بخصوص إطارها التنظيمي",
+        "contentArabic": "اسم الشركة: وثائق شركة صندوق استثمار المصريين للاستثمار العقارى <br />كود الترقيم الدولي: EGS694B1C017<br />كود رويترز: EGREF.CA<br />مضمون الإعلان :<br />بيان من الشركة بخصوص الإطار التنظيمي للشركة.<br /><img style=\"vertical-align: middle;padding:3px;\" src=\"/images/pdf.gif\"> <a href=\"/downloads/Bulletins/348402_1.pdf\" target=\"_blank\">بيان من الشركة (1,324 KB)</a>",
+        "section": "General                                           ",
+        "sectionArabic": "الأخبار العامة                                    ",
+        "secId": 3,
+        "material": null,
+        "egx": 0,
+        "isin": "EGS694B1C017",
+        "companyName": "وثائق شركة صندوق استثمار المصريين للاستثمار العقارى",
+        "companyNameArabic": "Egyptians Real Estate Fund Certificates",
+        "sectorId": 24,
+        "attachments": []
+      },
+      {
+        "code": 299025,
+        "dateStamp": "2026-12-03T09:50:12",
+        "heading": "Amer Group Holding (AMER.CA) - AGM Invitation ",
+        "content": "Company: Amer Group Holding<br />Symbols: EGS675S1C011<br />Reuters: AMER.CA<br />Content: <br />Amer Group Holding invites its stakeholders to attend the AGM on 30/12/2026 at 03:00 PM.<br /><br /><img style=\"vertical-align: middle;padding:3px;\" src=\"/images/pdf.gif\"> <a href=\"/downloads/Bulletins/348400_1.pdf\" target=\"_blank\">Release from the Company (452 KB)</a>",
+        "headingArabic": "مجموعة عامر القابضة (عامر جروب) (AMER.CA) - دعوة الجمعية العامة العادية",
+        "contentArabic": "اسم الشركة: مجموعة عامر القابضة (عامر جروب)<br />كود الترقيم الدولي: EGS675S1C011<br />كود رويترز: AMER.CA<br />مضمون الإعلان : <br />تعلن شركة مجموعة عامر القابضة (عامر جروب) عن دعوة الجمعية العامة العادية المقرر انعقادها بتاريخ 30/12/2026 في تمام الساعة 03:00 مساءً.<br /><img style=\"vertical-align: middle;padding:3px;\" src=\"/images/pdf.gif\"> <a href=\"/downloads/Bulletins/348400_1.pdf\" target=\"_blank\">بيان من الشركة  (452 KB)</a>",
+        "section": "General                                           ",
+        "sectionArabic": "الأخبار العامة                                    ",
+        "secId": 3,
+        "material": null,
+        "egx": 0,
+        "isin": "EGS675S1C011",
+        "companyName": "(مجموعة عامر القابضة (عامر جروب",
+        "companyNameArabic": "Amer Group Holding",
+        "sectorId": 11,
+        "attachments": []
+      },
+      {
         "code": 299024,
         "dateStamp": "2026-12-03T09:46:12",
         "heading": "Release from Arabia Investments Holding (AIH.CA) Concerning the Board of Directors & the Executive Managers",
@@ -9528,78 +9636,6 @@
         "companyName": "كونتكت المالية القابضة",
         "companyNameArabic": "Contact Financial Holding",
         "sectorId": 24,
-        "attachments": []
-      },
-      {
-        "code": 298998,
-        "dateStamp": "2026-12-02T15:18:04",
-        "heading": "Aman For Securitization 1st Iss 2nd Pro Tranche C Oct 2027 FR (EGBAMSC1P2CCF) Declares Bond Dividends for Coupon No. (12) ",
-        "content": "Issuer Name : Aman For Securitization 1st Iss 2nd Pro Tranche C Oct 2027 FR<br />ISIN Code : EGB697J1S372<br />Reuters Code : EGBAMSC1P2CCF<br />Interest Type : Fixed<br />Coupon Interest : 21.05% <br />Coupon Amount : EGP 1.348480241<br />Coupon Number : 12<br />Coupon Date : 29/11/2026<br />Coupon Payment Date : 30/11/2026<br />Notes :  <br />Bond Redemption: EGP 10.4712041885 <br />",
-        "headingArabic": "سندات امان للتوريق الإصدار الأول برنامج الثاني شريحة ج أكتوبر 2027 (EGBAMSC1P2CCF) يعلن عن توزيع كوبون السند رقم (12)",
-        "contentArabic": "المصدر : سندات امان للتوريق الإصدار الأول برنامج الثاني شريحة ج أكتوبر 2027<br />كود الترقيم الدولي : EGB697J1S372<br />كود رويتيرز : EGBAMSC1P2CCF<br />نوع الفائدة : ثابتة<br />معدل فائدة الكوبون : 21.05% <br />قيمة الكوبون : 1.348480241 جم للسند<br />رقم الكوبون : 12<br />تاريخ الإستحقاق : 29/11/2026<br />تاريخ الصرف : 30/11/2026<br />ملاحظات :  <br />الإستهلاك من أصل السند :  10.4712041885 جم<br />",
-        "section": "General                                           ",
-        "sectionArabic": "الأخبار العامة                                    ",
-        "secId": 3,
-        "material": null,
-        "egx": 0,
-        "isin": "EGB697J1S372",
-        "companyName": "سندات امان للتوريق ص 1 ب 2 ش ج اكتوبر 2027 ع.ث",
-        "companyNameArabic": "Aman For Securitization 1st Iss 2nd Pro Tra C Oct 2027 FR",
-        "sectorId": null,
-        "attachments": []
-      },
-      {
-        "code": 298997,
-        "dateStamp": "2026-12-02T15:15:37",
-        "heading": "Aman For Securitization 2nd Iss Tranche C Dec 2026 (EGBAMSC2CCF) Declares Bond Dividends for Coupon No. (22) ",
-        "content": "Issuer Name : Aman For Securitization 2nd Iss Tranche C Dec 2026<br />ISIN Code : EGB697J1S299<br />Reuters Code : EGBAMSC2CCF<br />Interest Type : Fixed<br />Coupon Interest : 23.5% <br />Coupon Amount : EGP 0.2260642546<br />Coupon Number : 22<br />Coupon Date : 29/11/2026<br />Coupon Payment Date : 30/11/2026<br />Notes :  <br />Bond Redemption: EGP 6.0538116592 <br />",
-        "headingArabic": "سندات امان للتوريق الإصدار الثاني الشريحة ج ديسمبر 2026 (EGBAMSC2CCF) يعلن عن توزيع كوبون السند رقم (22)",
-        "contentArabic": "المصدر : سندات امان للتوريق الإصدار الثاني الشريحة ج ديسمبر 2026<br />كود الترقيم الدولي : EGB697J1S299<br />كود رويتيرز : EGBAMSC2CCF<br />نوع الفائدة : ثابتة<br />معدل فائدة الكوبون : 23.5% <br />قيمة الكوبون : 0.2260642546 جم للسند<br />رقم الكوبون : 22<br />تاريخ الإستحقاق : 29/11/2026<br />تاريخ الصرف : 30/11/2026<br />ملاحظات :  <br />الإستهلاك من أصل السند :  6.0538116592 جم<br />",
-        "section": "General                                           ",
-        "sectionArabic": "الأخبار العامة                                    ",
-        "secId": 3,
-        "material": null,
-        "egx": 0,
-        "isin": "EGB697J1S299",
-        "companyName": "سندات امان للتوريق الاصدار الثانى الشريحة ج ديسمبر 2026 ع.ث",
-        "companyNameArabic": "Aman For Securitization 2nd Iss Tran C Dec 2026 FR",
-        "sectorId": null,
-        "attachments": []
-      },
-      {
-        "code": 298996,
-        "dateStamp": "2026-12-02T15:13:31",
-        "heading": "Aman For Securitization 2nd Iss Tranche D Dec 2027 FR (EGBAMSC2DCF) Declares Bond Dividends for Coupon No. (22) ",
-        "content": "Issuer Name : Aman For Securitization 2nd Iss Tranche D Dec 2027 FR<br />ISIN Code : EGB697J1S307<br />Reuters Code : EGBAMSC2DCF<br />Interest Type : Fixed<br />Coupon Interest : 24% <br />Coupon Amount : EGP 1.9068493151<br />Coupon Number : 22<br />Coupon Date : 29/11/2026<br />Coupon Payment Date : 30/11/2026<br />",
-        "headingArabic": "سندات امان للتوريق الإصدار الثاني الشريحة د ديسمبر 2027 (EGBAMSC2DCF) يعلن عن توزيع كوبون السند رقم (22)",
-        "contentArabic": "المصدر : سندات امان للتوريق الإصدار الثاني الشريحة د ديسمبر 2027<br />كود الترقيم الدولي : EGB697J1S307<br />كود رويتيرز : EGBAMSC2DCF<br />نوع الفائدة : ثابتة<br />معدل فائدة الكوبون : 24% <br />قيمة الكوبون : 1.9068493151 جم للسند<br />رقم الكوبون : 22<br />تاريخ الإستحقاق : 29/11/2026<br />تاريخ الصرف : 30/11/2026<br />",
-        "section": "General                                           ",
-        "sectionArabic": "الأخبار العامة                                    ",
-        "secId": 3,
-        "material": null,
-        "egx": 0,
-        "isin": "EGB697J1S307",
-        "companyName": "سندات امان للتوريق الاصدار الثانى الشريحة د ديسمبر 2027 ع.ث",
-        "companyNameArabic": "Aman For Securitization 2nd Iss Tran D Dec 2027 FR",
-        "sectorId": null,
-        "attachments": []
-      },
-      {
-        "code": 298995,
-        "dateStamp": "2026-12-02T15:09:16",
-        "heading": "Aman For Securitization 2nd Iss 2nd Pro Tranche B Jan 2027 VR (EGBAMSC2P2BCV) Declares Bond Dividends for Coupon No. (10) ",
-        "content": "Issuer Name : Aman For Securitization 2nd Iss 2nd Pro Tranche B Jan 2027 VR<br />ISIN Code : EGB697J1S398<br />Reuters Code : EGBAMSC2P2BCV<br />Interest Type : Floating<br />Coupon Interest : 20.4% <br />Coupon Amount : EGP 0.4281416387<br />Coupon Number : 10<br />Coupon Date : 29/11/2026<br />Coupon Payment Date : 30/11/2026<br />Notes :  <br />Bond Redemption:  EGP 9.0566037736<br />",
-        "headingArabic": "سندات امان للتوريق الإصدار الثاني برنامج الثاني الشريحة ب يناير 2027 (EGBAMSC2P2BCV) يعلن عن توزيع كوبون السند رقم (10)",
-        "contentArabic": "المصدر : سندات امان للتوريق الإصدار الثاني برنامج الثاني الشريحة ب يناير 2027<br />كود الترقيم الدولي : EGB697J1S398<br />كود رويتيرز : EGBAMSC2P2BCV<br />نوع الفائدة : متغيرة<br />معدل فائدة الكوبون : 20.4% <br />قيمة الكوبون : 0.4281416387 جم للسند<br />رقم الكوبون : 10<br />تاريخ الإستحقاق : 29/11/2026<br />تاريخ الصرف : 30/11/2026<br />ملاحظات :  <br />الإستهلاك من أصل السند :  9.0566037736 جم<br />",
-        "section": "General                                           ",
-        "sectionArabic": "الأخبار العامة                                    ",
-        "secId": 3,
-        "material": null,
-        "egx": 0,
-        "isin": "EGB697J1S398",
-        "companyName": "سندات امان للتوريق ص 2 ب 2 ش ب يناير 2027 ع.م",
-        "companyNameArabic": "Aman For Securitization 2nd Iss 2nd Pro Tra B Jan 2027 VR",
-        "sectorId": null,
         "attachments": []
       }
     ],
