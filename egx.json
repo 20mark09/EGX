@@ -1,10 +1,10 @@
 {
   "source": "https://beta.egx.com.eg",
-  "lastUpdated": "2026-12-06 09:46:02 AM",
+  "lastUpdated": "2026-12-06 10:01:29 AM",
   "marketStatus": {
-    "status": "Closed",
-    "status_ar": "مغلق",
-    "statusDate": "2026-12-06T09:45:53"
+    "status": "Open",
+    "status_ar": "مفتوح",
+    "statusDate": "2026-12-06T10:01:17"
   },
   "indices": {
     "EGX30": null,
@@ -15,55 +15,91 @@
   "indexCharts": {
     "EGX30": {
       "live": {
-        "change": 0,
-        "changePer": 0,
-        "high": 50909.88,
-        "close": 50909.88,
+        "change": 0.75,
+        "changePer": 0.0014731914512467914,
+        "high": 50928.03,
+        "close": 50910.63,
         "open": 50909.88,
-        "low": 50909.88,
-        "ytdPercent": 21.7096,
+        "low": 50904.69,
+        "ytdPercent": 21.7114,
         "date": "2026-12-06T00:00:00"
       },
-      "points": []
+      "points": [
+        {
+          "time": "2026-12-06T09:58:00",
+          "value": 50909.88
+        },
+        {
+          "time": "2026-12-06T10:00:00",
+          "value": 50928.03
+        }
+      ]
     },
     "SHARIAH": {
       "live": {
-        "change": 0,
-        "changePer": 0,
-        "high": 6108.62,
-        "close": 6108.62,
+        "change": 0.56,
+        "changePer": 0.009167373318359958,
+        "high": 6111.69,
+        "close": 6109.18,
         "open": 6108.62,
-        "low": 6108.62,
-        "ytdPercent": 32.8605,
+        "low": 6107.65,
+        "ytdPercent": 32.8727,
         "date": "2026-12-06T00:00:00"
       },
-      "points": []
+      "points": [
+        {
+          "time": "2026-12-06T09:58:00",
+          "value": 6108.62
+        },
+        {
+          "time": "2026-12-06T10:00:00",
+          "value": 6111.69
+        }
+      ]
     },
     "EGX70": {
       "live": {
-        "change": 0,
-        "changePer": 0,
-        "high": 17492.18,
-        "close": 17492.18,
+        "change": 11.93,
+        "changePer": 0.06820190507986998,
+        "high": 17504.11,
+        "close": 17504.11,
         "open": 17492.18,
         "low": 17492.18,
-        "ytdPercent": 33.2704,
+        "ytdPercent": 33.3613,
         "date": "2026-12-06T00:00:00"
       },
-      "points": []
+      "points": [
+        {
+          "time": "2026-12-06T09:58:00",
+          "value": 17492.18
+        },
+        {
+          "time": "2026-12-06T10:00:00",
+          "value": 17500.81
+        }
+      ]
     },
     "EGX100": {
       "live": {
-        "change": 0,
-        "changePer": 0,
-        "high": 23303.41,
-        "close": 23303.41,
+        "change": 8.1,
+        "changePer": 0.034758861471346894,
+        "high": 23311.51,
+        "close": 23311.51,
         "open": 23303.41,
         "low": 23303.41,
-        "ytdPercent": 33.7287,
+        "ytdPercent": 33.7752,
         "date": "2026-12-06T00:00:00"
       },
-      "points": []
+      "points": [
+        {
+          "time": "2026-12-06T09:58:00",
+          "value": 23303.41
+        },
+        {
+          "time": "2026-12-06T10:00:00",
+          "value": 23307.94
+        }
+      ]
     }
   },
   "constituents": {
@@ -9243,6 +9279,60 @@
   "news": {
     "disclosure": [
       {
+        "code": 299102,
+        "dateStamp": "2026-12-06T09:56:14",
+        "heading": "Correction from Edita Food Industries S.A.E (EFID.CA) Concerning the EGM Invitation ",
+        "content": "Company: Edita Food Industries S.A.E <br />Symbols: EGS305I1C011<br />Reuters: EFID.CA<br />Content: <br />Referring to what was published on the trading screens on 26/11/2026 concerning the EGM invitation that will be held on 27/12/2026, a correction was received from the company.<br /><img style=\"vertical-align: middle;padding:3px;\" src=\"/images/pdf.gif\"> <a href=\"/downloads/Bulletins/348435_1.pdf\" target=\"_blank\">Correction from the Company in Arabic & English (370 KB)</a>",
+        "headingArabic": "استدراك من ايديتا للصناعات الغذائية (EFID.CA) بخصوص دعوة الجمعية العامة غير العادية",
+        "contentArabic": "اسم الشركة: ايديتا للصناعات الغذائية <br />كود الترقيم الدولي: EGS305I1C011<br />كود رويترز: EFID.CA<br />مضمون الإعلان :<br />بالإشارة إلى الإعلان المنشور على شاشات التداول بتاريخ 26/11/2026 بخصوص دعوة الجمعية العامة غير العادية المقرر انعقادها بتاريخ 27/12/2026, ورد استدراك من الشركة.<br /><img style=\"vertical-align: middle;padding:3px;\" src=\"/images/pdf.gif\"> <a href=\"/downloads/Bulletins/348435_1.pdf\" target=\"_blank\">استدراك lمن الشركة باللغة العربية والإنجليزية (370 KB)</a>",
+        "section": "General                                           ",
+        "sectionArabic": "الأخبار العامة                                    ",
+        "secId": 3,
+        "material": null,
+        "egx": 0,
+        "isin": "EGS305I1C011",
+        "companyName": "ايديتا للصناعات الغذائية",
+        "companyNameArabic": "Edita Food Industries S.A.E",
+        "sectorId": 19,
+        "attachments": []
+      },
+      {
+        "code": 299101,
+        "dateStamp": "2026-12-06T09:50:23",
+        "heading": "Egyptian Financial & Industrial (EFIC.CA) Reports its Financial Results (Consolidated) for the Period from 01/01/2026 to 30/09/2026 ",
+        "content": "Company Name: Egyptian Financial & Industrial<br />ISIN Code: EGS38381C017<br />Currency: Egyptian Pound<br />F/S (Consolidated) Period: From 01/01/2026 to 30/09/2026<br />Net profit: 821,277,025 <br />F/S (Consolidated) Period: From 01/01/2025 to 30/09/2025<br />Net Comparative profit: 803,147,165  <br />Audit Status: Reviewed<br />Source: Egyptian Financial & Industrial<br />Taking minority rights into consideration",
+        "headingArabic": " المالية و الصناعية المصرية (EFIC.CA) تعلن نتائج أعمالها المجمعة عن الفترة: من 01/01/2026 إلى 30/09/2026 ",
+        "contentArabic": "اسم الشركة: المالية و الصناعية المصرية<br />كود الترقيم الدولي: EGS38381C017<br />العملة: جنيه مصرى<br />القوائم المالية المجمعة عن الفترة: من 01/01/2026 إلى 30/09/2026<br />صافي الربح: 821,277,025 <br />أرقام المقارنة المجمعة عن الفترة: من 01/01/2025 إلى 30/09/2025<br />صافي الربح لفترة المقارنة: 803,147,165 <br />تقرير فحص محدود: مرفق<br />المصدر: المالية و الصناعية المصرية<br />مع الأخذ في الإعتبار حقوق الأقلية",
+        "section": "Financial Results                                 ",
+        "sectionArabic": "النتائج المالية                                   ",
+        "secId": 6,
+        "material": null,
+        "egx": 0,
+        "isin": "EGS38381C017",
+        "companyName": "المالية و الصناعية المصرية",
+        "companyNameArabic": "Egyptian Financial & Industrial",
+        "sectorId": 2,
+        "attachments": []
+      },
+      {
+        "code": 299099,
+        "dateStamp": "2026-12-06T09:47:49",
+        "heading": "Release from Telecom Egypt (ETEL.CA) Regarding Landing of the first Subsea Cable in Sharm El-Sheikh  ",
+        "content": "Company: Telecom Egypt <br />Symbols: EGS48031C016<br />Reuters: ETEL.CA<br />Content: <br />Release from the company regarding the expansion of its international network via Sinai marked by the landing of the first subsea cable in the city of Sharm El-Sheikh.<br /><img style=\"vertical-align: middle;padding:3px;\" src=\"/images/pdf.gif\"> <a href=\"/downloads/Bulletins/348433_1.pdf\" target=\"_blank\">Release from the Company in Arabic & English (425 KB)</a>",
+        "headingArabic": "بيان من المصرية للاتصالات (ETEL.CA) بخصوص إنزال أول كابل بحري بشرم الشيخ",
+        "contentArabic": "اسم الشركة: المصرية للاتصالات <br />كود الترقيم الدولي: EGS48031C016<br />كود رويترز: ETEL.CA<br />مضمون الإعلان :<br />بيان من الشركة بخصوص التوسع في شبكتها الدولية عبر سيناء بإنزال أول كابل بحري بمدينة شرم الشيخ.<br /><img style=\"vertical-align: middle;padding:3px;\" src=\"/images/pdf.gif\"> <a href=\"/downloads/Bulletins/348433_1.pdf\" target=\"_blank\">بيان من الشركة باللغتين العربية والإنجليزية (425 KB)</a>",
+        "section": "General                                           ",
+        "sectionArabic": "الأخبار العامة                                    ",
+        "secId": 3,
+        "material": null,
+        "egx": 0,
+        "isin": "EGS48031C016",
+        "companyName": "المصرية للاتصالات",
+        "companyNameArabic": "Telecom Egypt",
+        "sectorId": 18,
+        "attachments": []
+      },
+      {
         "code": 299098,
         "dateStamp": "2026-12-06T09:20:00",
         "heading": "Egyptian Financial & Industrial (EFIC.CA) - Decisions of the BoD Meeting ",
@@ -9546,60 +9636,6 @@
         "companyName": "النصر لتصنيع الحاصلات الزراعية",
         "companyNameArabic": "El Nasr For Manufacturing Agricultural Crops",
         "sectorId": 19,
-        "attachments": []
-      },
-      {
-        "code": 299065,
-        "dateStamp": "2026-12-03T13:43:30",
-        "heading": "Arab Cotton Ginning (ACGC.CA) - Listing Committee Decision",
-        "content": "Company Name : Arab Cotton Ginning<br />ISIN Code : EGS32221C011<br />Reuters Code : ACGC.CA<br />Content : <br />With reference to the provisions of Article (46,47) of the Listing Rules related to preparing and providing the EGX with the consolidated quarterly financial statements for the financial period ending on 31/12/2025, 31/03/2026 and the standalone and consolidated financial statments for the financial year ending on 30/06/2026 and the standalone and consolidated quarterly financial statements for the financial period ending on 30/09/2026.<br />The Listing Committee held on 02/12/2026 decided to impose an EGP 40000 penalty to impose  on the company due to the violation of Article (46) of the Listing Rules. <br />Grant the company a period of 15 days from the end of the granted period for the decision of the Listing Committee held on 24/11/2026 to provide EGX with the standalone quarterly financial statements for the financial period ending on 30/09/2026. <br />Grant the company a period of 15 days from the end of the granted period to provide EGX with the consolidated quarterly financial statements for the financial period ending on 30/09/2026 in light of the provisions of Article (64) of the executive regulations.<br />",
-        "headingArabic": "العربية لحليج الأقطان (ACGC.CA) - قرار لجنة القيد ",
-        "contentArabic": "بالإشارة إلى أحكام المادة (46،47) من قواعد قيد وشطب الأوراق المالية بالبورصة المصرية والخاصة بإعداد وبموافاة البورصة بالقوائم المالية المجمعة ربع السنوية عن الفترة المالية المنتهية في 31/12/2025و 31/03/2026 والقوائم المالية المستقلة والمجمعة السنوية عن السنة المالية المنتهية في 30/06/2026 والقوائم المستقلة والمجمعة عن الفترة المالية المنتهية في 30/09/2026.<br />قررت لجنة القيد بجلستها المنعقدة بتاريخ 02/12/2026 توقيع التزام مالي قدره 40000 جنيه علي الشركة، وذلك لعدم التزام الشركة باحكام المادة (46،47) من قواعد قيد وشطب الأوراق المالية وطبقًا لعقد تنظيم قيد الأوراق المالية بجداول البورصة المصرية و المبرم مع الشركة، على ان تقوم الشركة بسداد الالتزام المالي خلال 15 يوم من تاريخ إخطار الشركة بقرار لجنة القيد  <br />• منح الشركة مهلة 15 يوم من تاريخ انتهاء المهلة الممنوحة بقرار لجنة القيد بجلستها المنعقدة بتاريخ 24/11/2026 لموافاة البورصة بالقوائم المالية المستقلة ربع السنوية عن الفترة المالية المنتهية في 30/09/2026.<br />• منح الشركة مهلة 15 يوم من تاريخ إنتهاء المهلة الممنوحة لموافاة البورصة بالقوائم المالية المجمعة ربع السنوية عن الفترة المالية المنتهية في 30/09/2026، وذلك في ضوء أحكام المادة (64) من الإجراءات التنفيذية لقواعد قيد وشطب الأوراق المالية.<br />",
-        "section": "General                                           ",
-        "sectionArabic": "الأخبار العامة                                    ",
-        "secId": 3,
-        "material": null,
-        "egx": 0,
-        "isin": "EGS32221C011",
-        "companyName": "العربية لحليج الأقطان",
-        "companyNameArabic": "Arab Cotton Ginning",
-        "sectorId": 26,
-        "attachments": []
-      },
-      {
-        "code": 299064,
-        "dateStamp": "2026-12-03T13:38:30",
-        "heading": "El Nasr Clothes & Textiles (Kabo) (KABO.CA) - Listing Committee Decision",
-        "content": "Company Name : El Nasr Clothes & Textiles (Kabo)<br />ISIN Code : EGS33061C010<br />Reuters Code : KABO.CA<br />Content : <br />With reference to the provisions of Article (46,47) of the Listing Rules related to preparing and providing the EGX with the consolidated quarterly financial statements for the financial period ending on 31/12/2025, 31/03/2026 and the standalone and consolidated financial statments for the financial year ending on 30/06/2026 and the standalone and consolidated quarterly financial statements for the financial period ending on 30/09/2026.<br />The Listing Committee held on 02/12/2026 decided to Impose an EGP 40000 penalty to impose  on the company due to the violation of Article (46) of the Listing Rules. Grant the company a period of 15 days from the end of the granted period for the decision of the Listing Committee held on 24/11/2026 to provide EGX with the standalone quarterly financial statements for the financial period ending on 30/09/2026. <br />Grant the company a period of 15 days from the end of the granted period to provide EGX with the consolidated quarterly financial statements for the financial period ending on 30/09/2026 in light of the provisions of Article (64) of the executive regulations.<br />",
-        "headingArabic": "النصر للملابس والمنسوجات - كابو (KABO.CA) - قرار لجنة القيد ",
-        "contentArabic": "اسم الشركة : النصر للملابس والمنسوجات - كابو<br />كود الترقيم الدولي : EGS33061C010<br />كود رويترز : KABO.CA<br />مضمون الإعلان : <br />بالإشارة إلى أحكام المادة (46،47) من قواعد قيد وشطب الأوراق المالية بالبورصة المصرية والخاصة بإعداد وبموافاة البورصة بالقوائم المالية المجمعة ربع السنوية عن الفترة المالية المنتهية في 31/12/2025و 31/03/2026 والقوائم المالية المستقلة والمجمعة السنوية عن السنة المالية المنتهية في 30/06/2026 والقوائم المستقلة والمجمعة عن الفترة المالية المنتهية في 30/09/2026. <br />قررت لجنة القيد بجلستها المنعقدة بتاريخ 02/12/2026 توقيع التزام مالي قدره 40000 جنيه علي الشركة، وذلك لعدم التزام الشركة باحكام المادة (46،47) من قواعد قيد وشطب الاوراق المالية وطبقًا لعقد تنظيم قيد الاوراق المالية بجداول البورصة المصرية والمبرم مع الشركة، على ان تقوم الشركة بسداد الالتزام المالي خلال 15 يوم من تاريخ اخطار الشركة بقرار لجنة القيد  <br />• منح الشركة مهلة 15 يوم من تاريخ انتهاء المهلة الممنوحة بقرار لجنة القيد بجلستها المنعقدة بتاريخ 24/11/2026 لموافاة البورصة بالقوائم المالية المستقلة ربع السنوية عن الفترة المالية المنتهية في 30/09/2026.<br />• منح الشركة مهلة 15 يوم من تاريخ انتهاء المهلة الممنوحة لموافاة البورصة بالقوائم المالية المجمعة ربع السنوية عن الفترة المالية المنتهية في 30/09/2026، وذلك في ضوء أحكام المادة (64) من الإجراءات التنفيذية لقواعد قيد وشطب الأوراق المالية.<br /><br /><br />",
-        "section": "General                                           ",
-        "sectionArabic": "الأخبار العامة                                    ",
-        "secId": 3,
-        "material": null,
-        "egx": 0,
-        "isin": "EGS33061C010",
-        "companyName": "النصر للملابس والمنسوجات - كابو",
-        "companyNameArabic": "El Nasr Clothes & Textiles (Kabo)",
-        "sectorId": 26,
-        "attachments": []
-      },
-      {
-        "code": 299063,
-        "dateStamp": "2026-12-03T13:34:15",
-        "heading": "Ceramic & Porcelain (PRCL.CA) - Listing Committee Decision",
-        "content": "Company Name : Ceramic & Porcelain<br />ISIN Code : EGS3C111C019<br />Reuters Code : PRCL.CA<br />Content : <br />The Listing Committee held on 02/12/2026 decided to address the company to abide by the provisions of Article (31) of the Listing Rules And of Article (45) of the executive regulations.<br />",
-        "headingArabic": "العامة لمنتجات الخزف والصيني (PRCL.CA) - قرار لجنة القيد ",
-        "contentArabic": "اسم الشركة : العامة لمنتجات الخزف والصيني<br />كود الترقيم الدولي : EGS3C111C019<br />كود رويترز : PRCL.CA<br />مضمون الإعلان : <br />قررت لجنة القيد بجلستها المنعقدة بتاريخ 02/12/2026 التنبيه علي الشركة بمراعاة أحكام المادة (31) من قواعد قيد وشطب الأوراق المالية والمادة (45) من الإجراءات التنفيذية لقواعد قيد وشطب الأوراق المالية مستقبلًا.<br />",
-        "section": "General                                           ",
-        "sectionArabic": "الأخبار العامة                                    ",
-        "secId": 3,
-        "material": null,
-        "egx": 0,
-        "isin": "EGS3C111C019",
-        "companyName": "العامة لمنتجات الخزف والصيني",
-        "companyNameArabic": "Ceramic & Porcelain",
-        "sectorId": 27,
         "attachments": []
       }
     ],
