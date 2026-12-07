@@ -1,10 +1,10 @@
 {
   "source": "https://beta.egx.com.eg",
-  "lastUpdated": "2026-12-07 09:46:03 AM",
+  "lastUpdated": "2026-12-07 10:01:19 AM",
   "marketStatus": {
-    "status": "Closed",
-    "status_ar": "مغلق",
-    "statusDate": "2026-12-07T09:45:55"
+    "status": "Open",
+    "status_ar": "مفتوح",
+    "statusDate": "2026-12-07T10:01:14"
   },
   "indices": {
     "EGX30": null,
@@ -15,55 +15,91 @@
   "indexCharts": {
     "EGX30": {
       "live": {
-        "change": 0,
-        "changePer": 0,
-        "high": 50810.82,
-        "close": 50810.82,
+        "change": 10.22,
+        "changePer": 0.020113826149627187,
+        "high": 50823.54,
+        "close": 50821.04,
         "open": 50810.82,
         "low": 50810.82,
-        "ytdPercent": 21.4728,
+        "ytdPercent": 21.4972,
         "date": "2026-12-07T00:00:00"
       },
-      "points": []
+      "points": [
+        {
+          "time": "2026-12-07T09:58:00",
+          "value": 50810.82
+        },
+        {
+          "time": "2026-12-07T10:00:00",
+          "value": 50823.54
+        }
+      ]
     },
     "SHARIAH": {
       "live": {
-        "change": 0,
-        "changePer": 0,
-        "high": 6057.16,
-        "close": 6057.16,
+        "change": 2.97,
+        "changePer": 0.04903288009562237,
+        "high": 6060.31,
+        "close": 6060.13,
         "open": 6057.16,
         "low": 6057.16,
-        "ytdPercent": 31.7413,
+        "ytdPercent": 31.8059,
         "date": "2026-12-07T00:00:00"
       },
-      "points": []
+      "points": [
+        {
+          "time": "2026-12-07T09:58:00",
+          "value": 6057.16
+        },
+        {
+          "time": "2026-12-07T10:00:00",
+          "value": 6060.31
+        }
+      ]
     },
     "EGX70": {
       "live": {
-        "change": 0,
-        "changePer": 0,
-        "high": 17342.01,
-        "close": 17342.01,
+        "change": 17.69,
+        "changePer": 0.10200663014264205,
+        "high": 17360.05,
+        "close": 17359.7,
         "open": 17342.01,
         "low": 17342.01,
-        "ytdPercent": 32.1263,
+        "ytdPercent": 32.2611,
         "date": "2026-12-07T00:00:00"
       },
-      "points": []
+      "points": [
+        {
+          "time": "2026-12-07T09:58:00",
+          "value": 17342.01
+        },
+        {
+          "time": "2026-12-07T10:00:00",
+          "value": 17360.05
+        }
+      ]
     },
     "EGX100": {
       "live": {
-        "change": 0,
-        "changePer": 0,
-        "high": 23148.84,
-        "close": 23148.84,
+        "change": 19.46,
+        "changePer": 0.08406468747462076,
+        "high": 23169.16,
+        "close": 23168.3,
         "open": 23148.84,
         "low": 23148.84,
-        "ytdPercent": 32.8417,
+        "ytdPercent": 32.9534,
         "date": "2026-12-07T00:00:00"
       },
-      "points": []
+      "points": [
+        {
+          "time": "2026-12-07T09:58:00",
+          "value": 23148.84
+        },
+        {
+          "time": "2026-12-07T10:00:00",
+          "value": 23169.16
+        }
+      ]
     }
   },
   "constituents": {
@@ -9243,6 +9279,60 @@
   "news": {
     "disclosure": [
       {
+        "code": 299145,
+        "dateStamp": "2026-12-07T09:58:21",
+        "heading": "Release from Grand Investment Capital (GRCA.CA) Regarding One of the Company’s Executive Directors ",
+        "content": "Company: Grand Investment Capital <br />Symbols: EGS69261C013<br />Reuters: GRCA.CA<br />Content:<br />Release from the company regarding the resignation of one of the company’s Executive Directors.<br /><img style=\"vertical-align: middle;padding:3px;\" src=\"/images/pdf.gif\"> <a href=\"/downloads/Bulletins/348469_1.pdf\" target=\"_blank\">Release from the Company (323 KB)</a>",
+        "headingArabic": "بيان من جراند انفستمنت القابضة للاستثمارات المالية (GRCA.CA) بخصوص أحد المديريين التنفيذيين بالشركة",
+        "contentArabic": "اسم الشركة: جراند انفستمنت القابضة للاستثمارات المالية <br />كود الترقيم الدولي: EGS69261C013<br />كود رويترز: GRCA.CA<br />مضمون الإعلان :<br />بيان من الشركة بخصوص استقالة أحد المديريين التنفيذيين بالشركة.<br /><img style=\"vertical-align: middle;padding:3px;\" src=\"/images/pdf.gif\"> <a href=\"/downloads/Bulletins/348469_1.pdf\" target=\"_blank\">بيان من الشركة  (323 KB)</a>",
+        "section": "General                                           ",
+        "sectionArabic": "الأخبار العامة                                    ",
+        "secId": 3,
+        "material": null,
+        "egx": 0,
+        "isin": "EGS69261C013",
+        "companyName": "جراند انفستمنت القابضة للاستثمارات المالية",
+        "companyNameArabic": "Grand Investment Capital",
+        "sectorId": 24,
+        "attachments": []
+      },
+      {
+        "code": 299144,
+        "dateStamp": "2026-12-07T09:55:58",
+        "heading": "Arabian Cement Company (ARCC.CA) - AGM Minutes (Notarized) ",
+        "content": "Company: Arabian Cement Company<br />Symbols: EGS3C0O1C016<br />Reuters: ARCC.CA<br />Content: <br />Notarized minutes of the AGM held on 02/12/2026.<br /><img style=\"vertical-align: middle;padding:3px;\" src=\"/images/pdf.gif\"> <a href=\"/downloads/Bulletins/348468_1.pdf\" target=\"_blank\">AGM Minutes (Notarized)  (2,330 KB)</a>",
+        "headingArabic": "العربية للاسمنت (ARCC.CA) - محضر اجتماع الجمعية العامة العادية (موثق) ",
+        "contentArabic": "اسم الشركة: العربية للاسمنت<br />كود الترقيم الدولي: EGS3C0O1C016<br />كود رويترز: ARCC.CA<br />مضمون الإعلان : <br />محضر اجتماع الجمعية العامة العادية التي انعقدت يوم 02/12/2026 (موثق).<br /><img style=\"vertical-align: middle;padding:3px;\" src=\"/images/pdf.gif\"> <a href=\"/downloads/Bulletins/348468_1.pdf\" target=\"_blank\">محضر اجتماع الجمعية العامة العادية (موثق) (2,330 KB)</a>",
+        "section": "General Assemblies                                ",
+        "sectionArabic": "الجمعيات العامة                                   ",
+        "secId": 5,
+        "material": null,
+        "egx": 0,
+        "isin": "EGS3C0O1C016",
+        "companyName": "العربية للاسمنت",
+        "companyNameArabic": "Arabian Cement Company",
+        "sectorId": 27,
+        "attachments": []
+      },
+      {
+        "code": 299143,
+        "dateStamp": "2026-12-07T09:54:06",
+        "heading": "Naeem Real Estate Holding Group (NARE.CA) - EGM Resolutions",
+        "content": "Company: Naeem Real Estate Holding Group<br />Symbols: EGS69191C012<br />Reuters: NARE.CA<br />Content: <br />Naeem Real Estate Holding Group EGM resolutions held on 06/12/2026.<br /><img style=\"vertical-align: middle;padding:3px;\" src=\"/images/pdf.gif\"> <a href=\"/downloads/Bulletins/348467_1.pdf\" target=\"_blank\">EGM Resolutions (966 KB)</a>",
+        "headingArabic": "مجموعة النعيم العقارية القابضة (NARE.CA) - ملخص قرارات الجمعية العامة غير العادية",
+        "contentArabic": "اسم الشركة: مجموعة النعيم العقارية القابضة<br />كود الترقيم الدولي: EGS69191C012<br />كود رويترز: NARE.CA<br />مضمون الإعلان : <br />ملخص قرارات الجمعية العامة غير العادية المنعقدة بتاريخ 06/12/2026.<br /><img style=\"vertical-align: middle;padding:3px;\" src=\"/images/pdf.gif\"> <a href=\"/downloads/Bulletins/348467_1.pdf\" target=\"_blank\">ملخص قرارات الجمعية العامة غير العادية (966 KB)</a>",
+        "section": "General Assemblies                                ",
+        "sectionArabic": "الجمعيات العامة                                   ",
+        "secId": 5,
+        "material": null,
+        "egx": 0,
+        "isin": "EGS69191C012",
+        "companyName": "مجموعة النعيم العقارية القابضة",
+        "companyNameArabic": "Naeem Real Estate Holding Group",
+        "sectorId": 11,
+        "attachments": []
+      },
+      {
         "code": 299142,
         "dateStamp": "2026-12-07T09:07:19",
         "heading": "Release from Ibnsina Pharma (ISPH.CA) Regarding the Purchase of Treasury Stocks",
@@ -9546,60 +9636,6 @@
         "companyName": "بنك الشركة المصرفية العربية الدولية- شركة مساهمة مصرية",
         "companyNameArabic": "Societe Arabe Internationale De Banque S.A.E.",
         "sectorId": 1,
-        "attachments": []
-      },
-      {
-        "code": 299122,
-        "dateStamp": "2026-12-06T13:06:01",
-        "heading": "Aman For Securitization 1st Iss 1st Prog Tranche C October 2027 (AMAN1P1C=CA) Declares Bond Dividends for Coupon No. (45) ",
-        "content": "Issuer Name : Aman For Securitization 1st Iss  1st Prog Tranche C October 2027<br />ISIN Code : EGB697J1S034<br />Reuters Code : AMAN1P1C=CA<br />Interest Type : Fixed<br />Coupon Interest : 18.7% <br />Coupon Amount : EGP 0.5198630137<br />Coupon Number : 45<br />Coupon Date : 29/11/2026<br />Coupon Payment Date : 30/11/2026<br />Notes :  <br />Bond Redemption: EGP 7.2549019608<br />",
-        "headingArabic": "سندات امان للتوريق الاصدار الأول برنامج أول شريحة ج أكتوبر 2027 (AMAN1P1C=CA) يعلن عن توزيع كوبون السند رقم (45)",
-        "contentArabic": "المصدر : سندات امان للتوريق الاصدار الأول برنامج أول شريحة ج أكتوبر 2027<br />كود الترقيم الدولي : EGB697J1S034<br />كود رويتيرز : AMAN1P1C=CA<br />نوع الفائدة : ثابتة<br />معدل فائدة الكوبون : 18.7% <br />قيمة الكوبون : 0.5198630137 جم للسند<br />رقم الكوبون : 45<br />تاريخ الإستحقاق : 29/11/2026<br />تاريخ الصرف : 30/11/2026<br />ملاحظات :  <br />الإستهلاك من أصل السند :  7.2549019608 جم<br />",
-        "section": "General                                           ",
-        "sectionArabic": "الأخبار العامة                                    ",
-        "secId": 3,
-        "material": null,
-        "egx": 0,
-        "isin": "EGB697J1S034",
-        "companyName": "سندات امان للتوريق الاصدار 1 برنامج اول شريحة  ج اكتوبر 2027",
-        "companyNameArabic": "Aman For Securitization 1st Iss  1st Prog Tran C October 202",
-        "sectorId": null,
-        "attachments": []
-      },
-      {
-        "code": 299121,
-        "dateStamp": "2026-12-06T12:58:29",
-        "heading": "Aman For Securitization 2nd Iss 2nd Pro Tranche C Dec 2027 VR (EGBAMSC2P2CCV) Declares Bond Dividends for Coupon No. (10) ",
-        "content": "Issuer Name : Aman For Securitization 2nd Iss 2nd Pro Tranche C Dec 2027 VR<br />ISIN Code : EGB697J1S406<br />Reuters Code : EGBAMSC2P2CCV<br />Interest Type : Floating<br />Coupon Interest : 21.05% <br />Coupon Amount : EGP 1.6724657534<br />Coupon Number : 10<br />Coupon Date : 29/11/2026<br />Coupon Payment Date : 30/11/2026<br />",
-        "headingArabic": "سندات امان للتوريق الإصدار الثاني برنامج الثاني الشريحة ج ديسمبر 2027 (EGBAMSC2P2CCV) يعلن عن توزيع كوبون السند رقم (10)",
-        "contentArabic": "المصدر : سندات امان للتوريق الإصدار الثاني برنامج الثاني الشريحة ج ديسمبر 2027<br />كود الترقيم الدولي : EGB697J1S406<br />كود رويتيرز : EGBAMSC2P2CCV<br />نوع الفائدة : متغيرة<br />معدل فائدة الكوبون : 21.05% <br />قيمة الكوبون : 1.6724657534 جم للسند<br />رقم الكوبون : 10<br />تاريخ الإستحقاق : 29/11/2026<br />تاريخ الصرف : 30/11/2026<br />",
-        "section": "General                                           ",
-        "sectionArabic": "الأخبار العامة                                    ",
-        "secId": 3,
-        "material": null,
-        "egx": 0,
-        "isin": "EGB697J1S406",
-        "companyName": "سندات امان للتوريق ص 2 ب 2 ش ج ديسمبر 2027 ع.م",
-        "companyNameArabic": "Aman For Securitization 2nd Iss 2nd Pro Tra C Dec 2027 VR",
-        "sectorId": null,
-        "attachments": []
-      },
-      {
-        "code": 299120,
-        "dateStamp": "2026-12-06T12:36:13",
-        "heading": "O B Financial Holding S.A.E (OFH.CA) Reports 9 Months Consolidated Results",
-        "content": "Company Name :  O B Financial Holding S.A.E<br />ISIN Code    : EGS696S1C016<br />Currency     : EGP<br />F/S Consolidated Period : From 01/01/2026 To 30/09/2026<br />Net Profit   : 87,183 Value In Thousand<br />F/S Consolidated Period : From 01/01/2025 To 30/09/2025<br />Net Comparative Loss   : 13,903 Value In Thousand<br />Audit Status : Reviewed<br />Comment : taking minority interests into consideration<br />Source :  O B Financial Holding S.A.E<br />",
-        "headingArabic": "أو بى المالية القابضة (OFH.CA) تعلن نتائج أعمالها المجمعة عن 9 أشهر",
-        "contentArabic": "اسم الشركة       : أو بى المالية القابضة<br />كود الترقيم الدولي : EGS696S1C016<br />العملة           : جنيه مصري<br />القوائم المالية المجمعة عن الفترة :من 01/01/2026 الى 30/09/2026<br />صافي الربح   : 87,183 القيمة بالالف <br />ارقام المقارنة المجمعة عن الفترة  : من 01/01/2025 الى 30/09/2025<br />صافي الخسارة لفترة المقارنة   : 13,903 القيمة بالالف <br />تقرير الفحص المحدود : مرفق<br />مع الأخذ في الإعتبار حقوق الأقلية<br />المصدر : أو بى المالية القابضة<br />",
-        "section": "Financial Results                                 ",
-        "sectionArabic": "النتائج المالية                                   ",
-        "secId": 6,
-        "material": null,
-        "egx": 0,
-        "isin": "EGS696S1C016",
-        "companyName": "او بي المالية القابضة",
-        "companyNameArabic": "O B  Financial Holding",
-        "sectorId": 24,
         "attachments": []
       }
     ],
