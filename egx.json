@@ -1,10 +1,10 @@
 {
   "source": "https://beta.egx.com.eg",
-  "lastUpdated": "2026-12-14 09:46:14 AM",
+  "lastUpdated": "2026-12-14 10:01:25 AM",
   "marketStatus": {
-    "status": "Closed",
-    "status_ar": "مغلق",
-    "statusDate": "2026-12-14T09:46:10"
+    "status": "Open",
+    "status_ar": "مفتوح",
+    "statusDate": "2026-12-14T10:01:20"
   },
   "indices": {
     "EGX30": null,
@@ -15,55 +15,91 @@
   "indexCharts": {
     "EGX30": {
       "live": {
-        "change": 0,
-        "changePer": 0,
-        "high": 50116.52,
-        "close": 50116.52,
+        "change": 9.54,
+        "changePer": 0.019035639346067924,
+        "high": 50126.06,
+        "close": 50126.06,
         "open": 50116.52,
-        "low": 50116.52,
-        "ytdPercent": 19.8129,
+        "low": 50111.54,
+        "ytdPercent": 19.8358,
         "date": "2026-12-14T00:00:00"
       },
-      "points": []
+      "points": [
+        {
+          "time": "2026-12-14T09:58:00",
+          "value": 50116.52
+        },
+        {
+          "time": "2026-12-14T10:00:00",
+          "value": 50123.8
+        }
+      ]
     },
     "SHARIAH": {
       "live": {
-        "change": 0,
-        "changePer": 0,
-        "high": 5982.21,
-        "close": 5982.21,
+        "change": 0.54,
+        "changePer": 0.009026764356316478,
+        "high": 5982.75,
+        "close": 5982.75,
         "open": 5982.21,
-        "low": 5982.21,
-        "ytdPercent": 30.1111,
+        "low": 5977.35,
+        "ytdPercent": 30.1229,
         "date": "2026-12-14T00:00:00"
       },
-      "points": []
+      "points": [
+        {
+          "time": "2026-12-14T09:58:00",
+          "value": 5982.21
+        },
+        {
+          "time": "2026-12-14T10:00:00",
+          "value": 5982.38
+        }
+      ]
     },
     "EGX70": {
       "live": {
-        "change": 0,
-        "changePer": 0,
+        "change": -12.51,
+        "changePer": -0.07455508315484215,
         "high": 16779.54,
-        "close": 16779.54,
+        "close": 16767.03,
         "open": 16779.54,
-        "low": 16779.54,
-        "ytdPercent": 27.8409,
+        "low": 16758.46,
+        "ytdPercent": 27.7456,
         "date": "2026-12-14T00:00:00"
       },
-      "points": []
+      "points": [
+        {
+          "time": "2026-12-14T09:58:00",
+          "value": 16779.54
+        },
+        {
+          "time": "2026-12-14T10:00:00",
+          "value": 16779.54
+        }
+      ]
     },
     "EGX100": {
       "live": {
-        "change": 0,
-        "changePer": 0,
+        "change": -11.36,
+        "changePer": -0.05060692673400002,
         "high": 22447.52,
-        "close": 22447.52,
+        "close": 22436.16,
         "open": 22447.52,
-        "low": 22447.52,
-        "ytdPercent": 28.8171,
+        "low": 22426.98,
+        "ytdPercent": 28.7519,
         "date": "2026-12-14T00:00:00"
       },
-      "points": []
+      "points": [
+        {
+          "time": "2026-12-14T09:58:00",
+          "value": 22447.52
+        },
+        {
+          "time": "2026-12-14T10:00:00",
+          "value": 22447.52
+        }
+      ]
     }
   },
   "constituents": {
@@ -9243,6 +9279,24 @@
   "news": {
     "disclosure": [
       {
+        "code": 299406,
+        "dateStamp": "2026-12-14T09:56:07",
+        "heading": "Release from Orascom Construction PLC (ORAS.CA) Regarding the Sustainable Water Supply Project ",
+        "content": "Company Name : Orascom Construction PLC<br />ISIN Code : EGS95001C011<br />Reuters Code : ORAS.CA<br />Content : <br />Release from the company regarding the commencement of treated water production as part of the sustainable water supply project in Abu Dhabi.<br /><br /><img style=\"vertical-align: middle;padding:3px;\" src=\"/images/pdf.gif\"> <a href=\"/downloads/Bulletins/348654_1.pdf\" target=\"_blank\">Release from the Company in Arabic & English (636 KB)</a>",
+        "headingArabic": "بيان من اوراسكوم كونستراكشون بي ال سي (ORAS.CA) بخصوص مشروع إمدادات المياه المستدامة ",
+        "contentArabic": "اسم الشركة : اوراسكوم كونستراكشون بي ال سي<br />كود الترقيم الدولي : EGS95001C011<br />كود رويترز : ORAS.CA<br />مضمون الإعلان : <br />بيان من الشركة بخصوص بدأ إنتاج المياه المعالجة ضمن مشروع إمدادات المياه المستدامة في أبو ظبي.<br /><br /><img style=\"vertical-align: middle;padding:3px;\" src=\"/images/pdf.gif\"> <a href=\"/downloads/Bulletins/348654_1.pdf\" target=\"_blank\">بيان من الشركة باللغتين العربية والإنجليزية (636 KB)</a>",
+        "section": "General                                           ",
+        "sectionArabic": "الأخبار العامة                                    ",
+        "secId": 3,
+        "material": null,
+        "egx": 0,
+        "isin": "EGS95001C011",
+        "companyName": "اوراسكوم كونستراكشون بي ال سي",
+        "companyNameArabic": "Orascom Construction PLC",
+        "sectorId": 25,
+        "attachments": []
+      },
+      {
         "code": 299405,
         "dateStamp": "2026-12-14T09:46:13",
         "heading": "Taqa Arabia (TAQA.CA) - Release from FRA",
@@ -9582,24 +9636,6 @@
         "companyName": "كرستمارك للمقاولات والتطوير العقاري",
         "companyNameArabic": "Creast Mark For Contracting And Real Estate Development",
         "sectorId": 25,
-        "attachments": []
-      },
-      {
-        "code": 299381,
-        "dateStamp": "2026-12-13T11:54:58",
-        "heading": "Egyptian for Tourism Resorts (EGTS.CA) Reports 6 Months Consolidated Results",
-        "content": "Company Name : Egyptian for Tourism Resorts<br />ISIN Code    : EGS70431C019<br />Currency     : EGP<br />F/S Consolidated Period : From 01/01/2026 To 30/06/2026<br />Net Profit   : 12,556,443<br />F/S Consolidated Period : From 01/01/2025 To 30/06/2025<br />Net Comparative Profit   : 29,449,227<br />Audit Status : Reviewed<br />Comment : Taking minority interests into consideration<br />Source : Egyptian for Tourism Resorts<br />",
-        "headingArabic": "المصرية للمنتجعات السياحية (EGTS.CA) تعلن نتائج اعمالها المجمعة عن 6 أشهر",
-        "contentArabic": "اسم الشركة       : المصرية للمنتجعات السياحية<br />كود الترقيم الدولي : EGS70431C019<br />العملة           : جنيه مصري<br />القوائم المالية المجمعة عن الفترة :من 01/01/2026 الى 30/06/2026<br />صافي الربح   : 12,556,443 <br />ارقام المقارنة المجمعة عن الفترة  : من 01/01/2025 الى 30/06/2025<br />صافي الربح لفترة المقارنة   : 29,449,227 <br />تقرير الفحص المحدود : مرفق<br />مع الاخذ في الاعتبار حقوق الاقلية<br />المصدر : المصرية للمنتجعات السياحية<br />",
-        "section": "Financial Results                                 ",
-        "sectionArabic": "النتائج المالية                                   ",
-        "secId": 6,
-        "material": null,
-        "egx": 0,
-        "isin": "EGS70431C019",
-        "companyName": "المصرية للمنتجعات السياحية",
-        "companyNameArabic": "Egyptian for Tourism Resorts",
-        "sectorId": 16,
         "attachments": []
       }
     ],
