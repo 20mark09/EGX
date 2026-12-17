@@ -1,10 +1,10 @@
 {
   "source": "https://beta.egx.com.eg",
-  "lastUpdated": "2026-12-17 02:46:07 PM",
+  "lastUpdated": "2026-12-17 03:01:19 PM",
   "marketStatus": {
     "status": "Closed",
     "status_ar": "مغلق",
-    "statusDate": "2026-12-17T14:45:59"
+    "statusDate": "2026-12-17T15:01:13"
   },
   "indices": {
     "EGX30": {
@@ -296,6 +296,14 @@
         {
           "time": "2026-12-17T14:45:00",
           "value": 50029.36
+        },
+        {
+          "time": "2026-12-17T14:50:00",
+          "value": 50029.36
+        },
+        {
+          "time": "2026-12-17T14:55:00",
+          "value": 50029.36
         }
       ]
     },
@@ -545,6 +553,14 @@
         },
         {
           "time": "2026-12-17T14:45:00",
+          "value": 5965.37
+        },
+        {
+          "time": "2026-12-17T14:50:00",
+          "value": 5965.37
+        },
+        {
+          "time": "2026-12-17T14:55:00",
           "value": 5965.37
         }
       ]
@@ -796,6 +812,14 @@
         {
           "time": "2026-12-17T14:45:00",
           "value": 15981.17
+        },
+        {
+          "time": "2026-12-17T14:50:00",
+          "value": 15981.17
+        },
+        {
+          "time": "2026-12-17T14:55:00",
+          "value": 15981.17
         }
       ]
     },
@@ -1045,6 +1069,14 @@
         },
         {
           "time": "2026-12-17T14:45:00",
+          "value": 21518.39
+        },
+        {
+          "time": "2026-12-17T14:50:00",
+          "value": 21518.39
+        },
+        {
+          "time": "2026-12-17T14:55:00",
           "value": 21518.39
         }
       ]
@@ -9729,7 +9761,7 @@
       "value": 457569006.28,
       "volume": 3674035,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": "Y",
       "tamayuz": null
     },
@@ -9779,7 +9811,7 @@
       "value": 446566518.31,
       "volume": 632375,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": "Y",
       "tamayuz": null
     },
@@ -9829,7 +9861,7 @@
       "value": 337862473.59,
       "volume": 2404299,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -9879,7 +9911,7 @@
       "value": 267565798.247,
       "volume": 281631568,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -9929,7 +9961,7 @@
       "value": 207720695.39,
       "volume": 2499978,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": "Y",
       "tamayuz": null
     },
@@ -9979,7 +10011,7 @@
       "value": 170260794.66,
       "volume": 30757729,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -10029,7 +10061,7 @@
       "value": 168044507.04,
       "volume": 9426172,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": "Y",
       "tamayuz": null
     },
@@ -10079,7 +10111,7 @@
       "value": 148725199.058,
       "volume": 529963169,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -10129,7 +10161,7 @@
       "value": 137450989.34,
       "volume": 13491920,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -10179,7 +10211,7 @@
       "value": 116222853.97,
       "volume": 71393019,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -10229,7 +10261,7 @@
       "value": 111474682.35,
       "volume": 11995509,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -10279,7 +10311,7 @@
       "value": 83700119.92,
       "volume": 4620621,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -10329,7 +10361,7 @@
       "value": 74896660.87,
       "volume": 36833212,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": "Y",
       "tamayuz": null
     },
@@ -10379,7 +10411,7 @@
       "value": 71352334.82,
       "volume": 46027378,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": "Y",
       "tamayuz": null
     },
@@ -10429,7 +10461,7 @@
       "value": 63274344.99,
       "volume": 916273,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -10479,7 +10511,7 @@
       "value": 62666760.41,
       "volume": 18197776,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -10529,7 +10561,7 @@
       "value": 60318604.75,
       "volume": 7864233,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -10579,7 +10611,7 @@
       "value": 59218761.89,
       "volume": 424011,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -10629,7 +10661,7 @@
       "value": 57658920.85,
       "volume": 1742701,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -10679,7 +10711,7 @@
       "value": 54871851.71,
       "volume": 8901120,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": "Y",
       "tamayuz": null
     },
@@ -10729,7 +10761,7 @@
       "value": 51369709.34,
       "volume": 1203033,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -10779,7 +10811,7 @@
       "value": 45601336.64,
       "volume": 160697,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -10829,7 +10861,7 @@
       "value": 42727081.45,
       "volume": 3466223,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -10879,7 +10911,7 @@
       "value": 40731935.95,
       "volume": 1746306,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -10929,7 +10961,7 @@
       "value": 39554765.743,
       "volume": 88943600,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -10979,7 +11011,7 @@
       "value": 38166355.4,
       "volume": 846503,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -11029,7 +11061,7 @@
       "value": 38127399.69,
       "volume": 3514442,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -11079,7 +11111,7 @@
       "value": 37136485.61,
       "volume": 118034,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -11129,7 +11161,7 @@
       "value": 36878584.38,
       "volume": 1496608,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": "Y",
       "tamayuz": null
     },
@@ -11179,7 +11211,7 @@
       "value": 35966030.85,
       "volume": 7044294,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -11229,7 +11261,7 @@
       "value": 34973223.364,
       "volume": 68073424,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -11279,7 +11311,7 @@
       "value": 33920134.04,
       "volume": 158320,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -11329,7 +11361,7 @@
       "value": 33595364.71,
       "volume": 400874,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -11379,7 +11411,7 @@
       "value": 32739210.455,
       "volume": 50769183,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": "Y",
       "tamayuz": null
     },
@@ -11429,7 +11461,7 @@
       "value": 32604154.9,
       "volume": 1758746,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -11479,7 +11511,7 @@
       "value": 31904246.38,
       "volume": 14655734,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -11529,7 +11561,7 @@
       "value": 31885232.84,
       "volume": 3014376,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": "Y",
       "tamayuz": null
     },
@@ -11579,7 +11611,7 @@
       "value": 31469657.01,
       "volume": 1411242,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": "Y",
       "tamayuz": null
     },
@@ -11629,7 +11661,7 @@
       "value": 30445088.66,
       "volume": 1148546,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -11679,7 +11711,7 @@
       "value": 30207520.75,
       "volume": 999582,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": "Y",
       "tamayuz": null
     },
@@ -11729,7 +11761,7 @@
       "value": 28173163.52,
       "volume": 16949920,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -11779,7 +11811,7 @@
       "value": 27894979.21,
       "volume": 789727,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": "Y",
       "tamayuz": null
     },
@@ -11829,7 +11861,7 @@
       "value": 26566548.86,
       "volume": 2219274,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -11879,7 +11911,7 @@
       "value": 25832641.86,
       "volume": 1091915,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": "Y",
       "tamayuz": null
     },
@@ -11929,7 +11961,7 @@
       "value": 25490086.42,
       "volume": 458199,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -11979,7 +12011,7 @@
       "value": 25320175.98,
       "volume": 2547541,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -12029,7 +12061,7 @@
       "value": 25292998.15,
       "volume": 428371,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -12079,7 +12111,7 @@
       "value": 23836983.18,
       "volume": 742705,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -12129,7 +12161,7 @@
       "value": 23819749.25,
       "volume": 2611208,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -12179,7 +12211,7 @@
       "value": 23254622.51,
       "volume": 3860679,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -12229,7 +12261,7 @@
       "value": 22273014.92,
       "volume": 3918899,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -12279,7 +12311,7 @@
       "value": 21531750.12,
       "volume": 1085905,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": "Y",
       "tamayuz": null
     },
@@ -12329,7 +12361,7 @@
       "value": 21491734.22,
       "volume": 3614325,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -12379,7 +12411,7 @@
       "value": 19002067.31,
       "volume": 410926,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -12429,7 +12461,7 @@
       "value": 18775698.24,
       "volume": 370590,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -12479,7 +12511,7 @@
       "value": 18668283.71,
       "volume": 171187,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": "Y",
       "tamayuz": null
     },
@@ -12529,7 +12561,7 @@
       "value": 18522408.51,
       "volume": 2277159,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -12579,7 +12611,7 @@
       "value": 17935052.08,
       "volume": 3221650,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -12629,7 +12661,7 @@
       "value": 17319258.05,
       "volume": 12021127,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -12679,7 +12711,7 @@
       "value": 17272407.09,
       "volume": 1814143,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -12729,7 +12761,7 @@
       "value": 16386834.09,
       "volume": 60846,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -12779,7 +12811,7 @@
       "value": 16366374.025,
       "volume": 33164216,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -12829,7 +12861,7 @@
       "value": 14539519.24,
       "volume": 682407,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -12879,7 +12911,7 @@
       "value": 14236783.52,
       "volume": 1727098,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -12929,7 +12961,7 @@
       "value": 14113952.83,
       "volume": 2219263,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": "Y",
       "tamayuz": null
     },
@@ -12979,7 +13011,7 @@
       "value": 13857778.09,
       "volume": 2388594,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -13029,7 +13061,7 @@
       "value": 13644180.21,
       "volume": 2311965,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": "Y",
       "tamayuz": null
     },
@@ -13079,7 +13111,7 @@
       "value": 12497692.3,
       "volume": 527509,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": "Y",
       "tamayuz": null
     },
@@ -13129,7 +13161,7 @@
       "value": 12361414.41,
       "volume": 571057,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -13179,7 +13211,7 @@
       "value": 12320905.68,
       "volume": 4989177,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -13229,7 +13261,7 @@
       "value": 11718172.651,
       "volume": 20325318,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -13279,7 +13311,7 @@
       "value": 11114514.15,
       "volume": 35864,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -13329,7 +13361,7 @@
       "value": 10817829.66,
       "volume": 2990177,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -13379,7 +13411,7 @@
       "value": 10670500.15,
       "volume": 895202,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": "Y",
       "tamayuz": null
     },
@@ -13429,7 +13461,7 @@
       "value": 10648180.03,
       "volume": 4702583,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -13479,7 +13511,7 @@
       "value": 10379758.25,
       "volume": 921289,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -13529,7 +13561,7 @@
       "value": 10049950.27,
       "volume": 15654944,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -13579,7 +13611,7 @@
       "value": 9765161.1,
       "volume": 1478172,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -13629,7 +13661,7 @@
       "value": 9549581.3,
       "volume": 268015,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -13679,7 +13711,7 @@
       "value": 9505675.05,
       "volume": 839673,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -13729,7 +13761,7 @@
       "value": 9393442.77,
       "volume": 1355458,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": "Y",
       "tamayuz": null
     },
@@ -13779,7 +13811,7 @@
       "value": 9369139.06,
       "volume": 1775036,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -13829,7 +13861,7 @@
       "value": 9212684.28,
       "volume": 4827299,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": "Y",
       "tamayuz": null
     },
@@ -13879,7 +13911,7 @@
       "value": 9205555.92,
       "volume": 1002950,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -13929,7 +13961,7 @@
       "value": 8903931.66,
       "volume": 1863698,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": "Y",
       "tamayuz": null
     },
@@ -13979,7 +14011,7 @@
       "value": 8835170.27,
       "volume": 29069,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -14029,7 +14061,7 @@
       "value": 8797584.99,
       "volume": 6683850,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -14079,7 +14111,7 @@
       "value": 8230524.19,
       "volume": 7141877,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -14129,7 +14161,7 @@
       "value": 7635989.58,
       "volume": 579981,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": "Y",
       "tamayuz": null
     },
@@ -14179,7 +14211,7 @@
       "value": 7433733.81,
       "volume": 87825,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -14229,7 +14261,7 @@
       "value": 7428326.48,
       "volume": 830736,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": "Y",
       "tamayuz": null
     },
@@ -14279,7 +14311,7 @@
       "value": 7250857.55,
       "volume": 77760,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": "Y",
       "tamayuz": null
     },
@@ -14329,7 +14361,7 @@
       "value": 7149102.56,
       "volume": 139474,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -14379,7 +14411,7 @@
       "value": 6802684.96,
       "volume": 2516636,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -14429,7 +14461,7 @@
       "value": 6763736,
       "volume": 57024,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -14479,7 +14511,7 @@
       "value": 6691213.37,
       "volume": 1387530,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -14529,7 +14561,7 @@
       "value": 6477375.21,
       "volume": 1563446,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -14579,7 +14611,7 @@
       "value": 6227890.23,
       "volume": 4637699,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": "Y",
       "tamayuz": null
     },
@@ -14629,7 +14661,7 @@
       "value": 6142946.968,
       "volume": 20577360,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -14679,7 +14711,7 @@
       "value": 6028964.03,
       "volume": 81868,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -14729,7 +14761,7 @@
       "value": 5940685.66,
       "volume": 413303,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": "Y",
       "tamayuz": null
     },
@@ -14779,7 +14811,7 @@
       "value": 5917732.21,
       "volume": 453031,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": "Y",
       "tamayuz": null
     },
@@ -14829,7 +14861,7 @@
       "value": 5905807.82,
       "volume": 411652,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -14879,7 +14911,7 @@
       "value": 5698200.926,
       "volume": 12017626,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -14929,7 +14961,7 @@
       "value": 5692546.733,
       "volume": 18040396,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -14979,7 +15011,7 @@
       "value": 5503009.246,
       "volume": 6073203,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -15029,7 +15061,7 @@
       "value": 5406560.81,
       "volume": 605734,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -15079,7 +15111,7 @@
       "value": 5401458.58,
       "volume": 187547,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -15129,7 +15161,7 @@
       "value": 5348163.84,
       "volume": 57737,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -15179,7 +15211,7 @@
       "value": 5251103.37,
       "volume": 863258,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -15229,7 +15261,7 @@
       "value": 5244141.38,
       "volume": 159949,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -15279,7 +15311,7 @@
       "value": 5240146.3,
       "volume": 32180,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -15329,7 +15361,7 @@
       "value": 5213331.07,
       "volume": 180964,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -15379,7 +15411,7 @@
       "value": 5197800.5,
       "volume": 145232,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -15429,7 +15461,7 @@
       "value": 5184065.023,
       "volume": 17070936,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -15479,7 +15511,7 @@
       "value": 5081604.73,
       "volume": 5073413,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -15529,7 +15561,7 @@
       "value": 4985027.47,
       "volume": 214986,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -15579,7 +15611,7 @@
       "value": 4963217.14,
       "volume": 3782312,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": "Y",
       "tamayuz": null
     },
@@ -15629,7 +15661,7 @@
       "value": 4821781.08,
       "volume": 1138933,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -15679,7 +15711,7 @@
       "value": 4806465.127,
       "volume": 131797,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -15729,7 +15761,7 @@
       "value": 4766096.136,
       "volume": 141704,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -15779,7 +15811,7 @@
       "value": 4756911.42,
       "volume": 362550,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -15829,7 +15861,7 @@
       "value": 4723608.45,
       "volume": 94784,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -15879,7 +15911,7 @@
       "value": 4710750.01,
       "volume": 3745438,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": "Y",
       "tamayuz": null
     },
@@ -15929,7 +15961,7 @@
       "value": 4696210.64,
       "volume": 2417454,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -15979,7 +16011,7 @@
       "value": 4639736.281,
       "volume": 6143241,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -16029,7 +16061,7 @@
       "value": 4603312.02,
       "volume": 2940674,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -16079,7 +16111,7 @@
       "value": 4472243.2,
       "volume": 357911,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -16129,7 +16161,7 @@
       "value": 4261169.13,
       "volume": 167427,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -16179,7 +16211,7 @@
       "value": 4157540.299,
       "volume": 53266604,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -16229,7 +16261,7 @@
       "value": 4154213.68,
       "volume": 740089,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -16279,7 +16311,7 @@
       "value": 4133403.74,
       "volume": 2165567,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -16329,7 +16361,7 @@
       "value": 4127899.973,
       "volume": 4701725,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -16379,7 +16411,7 @@
       "value": 4033462.83,
       "volume": 259305,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -16429,7 +16461,7 @@
       "value": 4011894.72,
       "volume": 310417,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -16479,7 +16511,7 @@
       "value": 3919834.74,
       "volume": 72709,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -16529,7 +16561,7 @@
       "value": 3901392.917,
       "volume": 13151840,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -16579,7 +16611,7 @@
       "value": 3826969.06,
       "volume": 8040,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -16629,7 +16661,7 @@
       "value": 3777779.18,
       "volume": 111899,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": "Y",
       "tamayuz": null
     },
@@ -16679,7 +16711,7 @@
       "value": 3610721.56,
       "volume": 190134,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -16729,7 +16761,7 @@
       "value": 3536023.71,
       "volume": 25123,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -16779,7 +16811,7 @@
       "value": 3380197.94,
       "volume": 37503,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -16829,7 +16861,7 @@
       "value": 3323644.91,
       "volume": 179029,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -16879,7 +16911,7 @@
       "value": 3200766.46,
       "volume": 140451,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -16929,7 +16961,7 @@
       "value": 3194437.52,
       "volume": 387279,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -16979,7 +17011,7 @@
       "value": 3190000.44,
       "volume": 15717,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -17029,7 +17061,7 @@
       "value": 3043659.56,
       "volume": 104868,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -17079,7 +17111,7 @@
       "value": 2999284.503,
       "volume": 6120520,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": "Y",
       "tamayuz": null
     },
@@ -17129,7 +17161,7 @@
       "value": 2990068.42,
       "volume": 161082,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -17179,7 +17211,7 @@
       "value": 2945461.23,
       "volume": 14525,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -17229,7 +17261,7 @@
       "value": 2901670.28,
       "volume": 62568,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -17279,7 +17311,7 @@
       "value": 2859936.59,
       "volume": 183940,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -17329,7 +17361,7 @@
       "value": 2766895.35,
       "volume": 208174,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -17379,7 +17411,7 @@
       "value": 2752153.944,
       "volume": 6098810,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -17429,7 +17461,7 @@
       "value": 2660671.66,
       "volume": 972637,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -17479,7 +17511,7 @@
       "value": 2658498.98,
       "volume": 14945,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -17529,7 +17561,7 @@
       "value": 2587634.32,
       "volume": 56539,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -17579,7 +17611,7 @@
       "value": 2553870.7,
       "volume": 124749,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -17629,7 +17661,7 @@
       "value": 2464075.37,
       "volume": 323736,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -17679,7 +17711,7 @@
       "value": 2344502.8,
       "volume": 375444,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -17729,7 +17761,7 @@
       "value": 2161272.37,
       "volume": 70222,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -17779,7 +17811,7 @@
       "value": 2157459.07,
       "volume": 45783,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -17829,7 +17861,7 @@
       "value": 2041533.86,
       "volume": 4618,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -17879,7 +17911,7 @@
       "value": 1990923.51,
       "volume": 7240,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -17929,7 +17961,7 @@
       "value": 1949280.52,
       "volume": 1613382,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -17979,7 +18011,7 @@
       "value": 1948700.26,
       "volume": 67447,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -18029,7 +18061,7 @@
       "value": 1901962.65,
       "volume": 1012496,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": "Y",
       "tamayuz": null
     },
@@ -18079,7 +18111,7 @@
       "value": 1846022,
       "volume": 966489,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -18129,7 +18161,7 @@
       "value": 1843324.61,
       "volume": 97492,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -18179,7 +18211,7 @@
       "value": 1826822.29,
       "volume": 91470,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -18229,7 +18261,7 @@
       "value": 1816865.28,
       "volume": 44323,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -18279,7 +18311,7 @@
       "value": 1770564.23,
       "volume": 297958,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -18329,7 +18361,7 @@
       "value": 1724322.894,
       "volume": 31193,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -18379,7 +18411,7 @@
       "value": 1721017,
       "volume": 75647,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": "Y",
       "tamayuz": null
     },
@@ -18429,7 +18461,7 @@
       "value": 1713605.69,
       "volume": 98685,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -18479,7 +18511,7 @@
       "value": 1679260.4,
       "volume": 40931,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -18529,7 +18561,7 @@
       "value": 1675512.88,
       "volume": 3490,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -18579,7 +18611,7 @@
       "value": 1651209.8,
       "volume": 150238,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -18629,7 +18661,7 @@
       "value": 1622615.27,
       "volume": 166342,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -18679,7 +18711,7 @@
       "value": 1596176.67,
       "volume": 12960,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -18729,7 +18761,7 @@
       "value": 1541790.87,
       "volume": 402402,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -18779,7 +18811,7 @@
       "value": 1452472.94,
       "volume": 173044,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -18829,7 +18861,7 @@
       "value": 1451907.55,
       "volume": 933518,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -18879,7 +18911,7 @@
       "value": 1332438.65,
       "volume": 164279,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -18929,7 +18961,7 @@
       "value": 1290855.89,
       "volume": 92050,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -18979,7 +19011,7 @@
       "value": 1250678.44,
       "volume": 21826,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -19029,7 +19061,7 @@
       "value": 1155707.99,
       "volume": 5445,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -19079,7 +19111,7 @@
       "value": 1149531.25,
       "volume": 52047,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -19129,7 +19161,7 @@
       "value": 1144074.65,
       "volume": 934,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -19179,7 +19211,7 @@
       "value": 1118508.85,
       "volume": 18295,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -19229,7 +19261,7 @@
       "value": 1090303.97,
       "volume": 59879,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -19279,7 +19311,7 @@
       "value": 1038660.25,
       "volume": 5801,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -19329,7 +19361,7 @@
       "value": 966678.09,
       "volume": 160037,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -19379,7 +19411,7 @@
       "value": 962823.12,
       "volume": 17027,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -19429,7 +19461,7 @@
       "value": 936598.96,
       "volume": 24655,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -19479,7 +19511,7 @@
       "value": 885264.418,
       "volume": 288224,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -19529,7 +19561,7 @@
       "value": 825008.92,
       "volume": 7930,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -19579,7 +19611,7 @@
       "value": 817969.07,
       "volume": 5248,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -19629,7 +19661,7 @@
       "value": 792731.9,
       "volume": 24472,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -19679,7 +19711,7 @@
       "value": 791908.49,
       "volume": 823233,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -19729,7 +19761,7 @@
       "value": 739140.95,
       "volume": 60023,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -19779,7 +19811,7 @@
       "value": 667990.211,
       "volume": 25410,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -19829,7 +19861,7 @@
       "value": 663796.42,
       "volume": 90029,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -19879,7 +19911,7 @@
       "value": 572918.55,
       "volume": 11737,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -19929,7 +19961,7 @@
       "value": 510201.37,
       "volume": 36374,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -19979,7 +20011,7 @@
       "value": 406805.31,
       "volume": 25110,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -20029,7 +20061,7 @@
       "value": 403985.36,
       "volume": 834,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -20079,7 +20111,7 @@
       "value": 341806.53,
       "volume": 67684,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -20129,7 +20161,7 @@
       "value": 332403.31,
       "volume": 1205,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -20179,7 +20211,7 @@
       "value": 298106.06,
       "volume": 1492,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -20229,7 +20261,7 @@
       "value": 262718.73,
       "volume": 10264,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -20279,7 +20311,7 @@
       "value": 235042.55,
       "volume": 1065,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -20329,7 +20361,7 @@
       "value": 190398.38,
       "volume": 258,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -20379,7 +20411,7 @@
       "value": 171690.93,
       "volume": 1521,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -20429,7 +20461,7 @@
       "value": 168395.44,
       "volume": 483,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -20479,7 +20511,7 @@
       "value": 146639.112,
       "volume": 22085,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -20529,7 +20561,7 @@
       "value": 135151.7,
       "volume": 79501,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -20579,7 +20611,7 @@
       "value": 114684.296,
       "volume": 54160,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -20629,7 +20661,7 @@
       "value": 114676.32,
       "volume": 38742,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -20679,7 +20711,7 @@
       "value": 97585.2,
       "volume": 200,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -20729,7 +20761,7 @@
       "value": 69087.57,
       "volume": 206,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -20779,7 +20811,7 @@
       "value": 62145.44,
       "volume": 43211,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -20829,7 +20861,7 @@
       "value": 22559.01,
       "volume": 1061,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -20879,7 +20911,7 @@
       "value": 16426.842,
       "volume": 100,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -20929,7 +20961,7 @@
       "value": 13270.52,
       "volume": 5660,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -20979,7 +21011,7 @@
       "value": 4000.44,
       "volume": 102,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -21029,7 +21061,7 @@
       "value": 1633.48,
       "volume": 1030,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -21079,7 +21111,7 @@
       "value": 25.56,
       "volume": 4,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -21129,7 +21161,7 @@
       "value": 18.91,
       "volume": 1,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     }
@@ -21181,7 +21213,7 @@
       "value": 60318604.75,
       "volume": 7864233,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -21231,7 +21263,7 @@
       "value": 4696210.64,
       "volume": 2417454,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -21281,7 +21313,7 @@
       "value": 168044507.04,
       "volume": 9426172,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": "Y",
       "tamayuz": null
     },
@@ -21331,7 +21363,7 @@
       "value": 18775698.24,
       "volume": 370590,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -21381,7 +21413,7 @@
       "value": 38166355.4,
       "volume": 846503,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     }
@@ -21433,7 +21465,7 @@
       "value": 11718172.651,
       "volume": 20325318,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -21483,7 +21515,7 @@
       "value": 12320905.68,
       "volume": 4989177,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -21533,7 +21565,7 @@
       "value": 30207520.75,
       "volume": 999582,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": "Y",
       "tamayuz": null
     },
@@ -21583,7 +21615,7 @@
       "value": 3919834.74,
       "volume": 72709,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     },
@@ -21633,7 +21665,7 @@
       "value": 4821781.08,
       "volume": 1138933,
       "withHistory": "N",
-      "writeTime": "202612171431",
+      "writeTime": "202612171446",
       "volatility": null,
       "tamayuz": null
     }
@@ -21641,30 +21673,30 @@
   "investorActivity": {
     "invsetorsStatistics": {
       "buyCom": 42550433525.1889,
-      "buyEg": 27082264205.861,
-      "buyF": 18767575798.7448,
-      "buyRet": 3299406479.4169,
-      "egTotal": 32340542667.89295,
-      "forTotal": 13509297336.71285,
-      "ratBuyCom": 92.8,
-      "ratBuyEg": 59.06,
-      "ratBuyFor": 40.93,
-      "ratBuyRat": 7.19,
-      "ratCom": 92.79,
+      "buyEg": 27085864994.407,
+      "buyF": 18767893548.7448,
+      "buyRet": 3303325017.9629,
+      "egTotal": 32344272026.43895,
+      "forTotal": 13509486516.71285,
+      "ratBuyCom": 92.79,
+      "ratBuyEg": 59.07,
+      "ratBuyFor": 40.92,
+      "ratBuyRat": 7.2,
+      "ratCom": 92.78,
       "ratEg": 70.53,
       "ratFor": 29.46,
-      "ratRet": 7.2,
-      "ratSellCom": 92.78,
+      "ratRet": 7.21,
+      "ratSellCom": 92.77,
       "ratSellEg": 82,
       "ratSellFor": 17.99,
-      "ratSellRat": 7.21,
-      "sellCom": 42541342226.6526,
-      "sellEg": 37598821129.9249,
-      "sellF": 8251018874.6809,
-      "sellRet": 3308497777.9532,
-      "totalValue": 45849840004.6058,
-      "tradeDate": "2026-12-17T14:29:39",
-      "tradeTime": "142939"
+      "ratSellRat": 7.22,
+      "sellCom": 42541459426.6526,
+      "sellEg": 37602679058.4709,
+      "sellF": 8251079484.6809,
+      "sellRet": 3312299116.4992,
+      "totalValue": 45853758543.1518,
+      "tradeDate": "2026-12-17T14:29:59",
+      "tradeTime": "142959"
     },
     "investorsType": [
       {
