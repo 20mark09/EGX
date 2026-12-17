@@ -1,10 +1,10 @@
 {
   "source": "https://beta.egx.com.eg",
-  "lastUpdated": "2026-12-17 09:46:09 AM",
+  "lastUpdated": "2026-12-17 10:01:20 AM",
   "marketStatus": {
-    "status": "Closed",
-    "status_ar": "مغلق",
-    "statusDate": "2026-12-17T09:46:03"
+    "status": "Open",
+    "status_ar": "مفتوح",
+    "statusDate": "2026-12-17T10:01:12"
   },
   "indices": {
     "EGX30": null,
@@ -15,55 +15,91 @@
   "indexCharts": {
     "EGX30": {
       "live": {
-        "change": 0,
-        "changePer": 0,
-        "high": 49005.85,
-        "close": 49005.85,
+        "change": 58.91,
+        "changePer": 0.12021013817738087,
+        "high": 49064.76,
+        "close": 49064.76,
         "open": 49005.85,
         "low": 49005.85,
-        "ytdPercent": 17.1577,
+        "ytdPercent": 17.2985,
         "date": "2026-12-17T00:00:00"
       },
-      "points": []
+      "points": [
+        {
+          "time": "2026-12-17T09:58:00",
+          "value": 49005.85
+        },
+        {
+          "time": "2026-12-17T10:00:00",
+          "value": 49063.3
+        }
+      ]
     },
     "SHARIAH": {
       "live": {
-        "change": 0,
-        "changePer": 0,
-        "high": 5867.68,
-        "close": 5867.68,
+        "change": 11.09,
+        "changePer": 0.18900144520491916,
+        "high": 5878.77,
+        "close": 5878.77,
         "open": 5867.68,
         "low": 5867.68,
-        "ytdPercent": 27.6201,
+        "ytdPercent": 27.8613,
         "date": "2026-12-17T00:00:00"
       },
-      "points": []
+      "points": [
+        {
+          "time": "2026-12-17T09:58:00",
+          "value": 5867.68
+        },
+        {
+          "time": "2026-12-17T10:00:00",
+          "value": 5878.72
+        }
+      ]
     },
     "EGX70": {
       "live": {
-        "change": 0,
-        "changePer": 0,
-        "high": 16113.53,
-        "close": 16113.53,
+        "change": 9.55,
+        "changePer": 0.05926696384963444,
+        "high": 16133.12,
+        "close": 16123.08,
         "open": 16113.53,
         "low": 16113.53,
-        "ytdPercent": 22.7667,
+        "ytdPercent": 22.8394,
         "date": "2026-12-17T00:00:00"
       },
-      "points": []
+      "points": [
+        {
+          "time": "2026-12-17T09:58:00",
+          "value": 16113.53
+        },
+        {
+          "time": "2026-12-17T10:00:00",
+          "value": 16133.12
+        }
+      ]
     },
     "EGX100": {
       "live": {
-        "change": 0,
-        "changePer": 0,
-        "high": 21580.37,
-        "close": 21580.37,
+        "change": 9.14,
+        "changePer": 0.04235330534184539,
+        "high": 21595.74,
+        "close": 21589.51,
         "open": 21580.37,
         "low": 21580.37,
-        "ytdPercent": 23.8409,
+        "ytdPercent": 23.8934,
         "date": "2026-12-17T00:00:00"
       },
-      "points": []
+      "points": [
+        {
+          "time": "2026-12-17T09:58:00",
+          "value": 21580.37
+        },
+        {
+          "time": "2026-12-17T10:00:00",
+          "value": 21595.74
+        }
+      ]
     }
   },
   "constituents": {
@@ -9243,6 +9279,78 @@
   "news": {
     "disclosure": [
       {
+        "code": 299594,
+        "dateStamp": "2026-12-17T09:59:34",
+        "heading": "The Arab Dairy Products Co. Arab Dairy - Panda (ADPC.CA) Reports its Financial Results (Consolidated) for the Period from 01/01/2026 to 30/09/2026 ",
+        "content": "Company Name: The Arab Dairy Products Co. Arab Dairy - Panda<br />ISIN Code: EGS30221C013<br />Currency: Egyptian Pound<br />F/S (Consolidated) Period: From 01/01/2026 to 30/09/2026<br />Net loss: 240,116,074 <br />F/S (Consolidated) Period: From 01/01/2025 to 30/09/2025<br />Net Comparative loss: 188,887,282  <br />Audit Status: Reviewed<br />Source: The Arab Dairy Products Co. Arab Dairy - Panda<br />Taking minority rights into consideration",
+        "headingArabic": "العربية لمنتجات الألبان\" آراب ديرى - باندا\" (ADPC.CA) تعلن نتائج أعمالها المجمعة عن الفترة: من 01/01/2026 إلى 30/09/2026 ",
+        "contentArabic": "اسم الشركة: العربية لمنتجات الألبان\" آراب ديرى - باندا\"<br />كود الترقيم الدولي: EGS30221C013<br />العملة: جنيه مصرى<br />القوائم المالية المجمعة عن الفترة: من 01/01/2026 إلى 30/09/2026<br />صافي الخسارة: 240,116,074 <br />أرقام المقارنة المجمعة عن الفترة: من 01/01/2025 إلى 30/09/2025<br />صافي الخسارة لفترة المقارنة: 188,887,282 <br />تقرير فحص محدود: مرفق<br />المصدر: العربية لمنتجات الألبان\" آراب ديرى - باندا\"<br />مع الأخذ في الإعتبار حقوق الأقلية",
+        "section": "Financial Results                                 ",
+        "sectionArabic": "النتائج المالية                                   ",
+        "secId": 6,
+        "material": null,
+        "egx": 0,
+        "isin": "EGS30221C013",
+        "companyName": "العربية لمنتجات الألبان\" آراب ديرى - باندا\"",
+        "companyNameArabic": "The Arab Dairy Products Co. Arab Dairy - Panda",
+        "sectorId": 19,
+        "attachments": []
+      },
+      {
+        "code": 299592,
+        "dateStamp": "2026-12-17T09:57:02",
+        "heading": "The Arab Dairy Products Co. Arab Dairy - Panda (ADPC.CA) - Decisions of the BoD' Meeting ",
+        "content": "Company: The Arab Dairy Products Co. Arab Dairy - Panda<br />Symbols: EGS30221C013<br />Reuters: ADPC.CA<br />Content: <br />Decisions of the Board of Directors' meeting held on 16/12/2026.<br /><br /><img style=\"vertical-align: middle;padding:3px;\" src=\"/images/pdf.gif\"> <a href=\"/downloads/Bulletins/348847_1.pdf\" target=\"_blank\">Decisions of the BoD Meeting in Arabic & English (864 KB)</a>",
+        "headingArabic": "العربية لمنتجات الألبان\" آراب ديرى - باندا\" (ADPC.CA) - قرارات مجلس إدارة الشركة ",
+        "contentArabic": "اسم الشركة: العربية لمنتجات الألبان\" آراب ديرى - باندا\"<br />كود الترقيم الدولي: EGS30221C013<br />كود رويترز: ADPC.CA<br />مضمون الإعلان : <br />قرارات مجلس إدارة الشركة بجلسته المنعقدة بتاريخ 16/12/2026.<br /><br /><img style=\"vertical-align: middle;padding:3px;\" src=\"/images/pdf.gif\"> <a href=\"/downloads/Bulletins/348847_1.pdf\" target=\"_blank\">قرارات مجلس إدارة الشركة باللغتين العربية والإنجليزية (864 KB)</a>",
+        "section": "General                                           ",
+        "sectionArabic": "الأخبار العامة                                    ",
+        "secId": 3,
+        "material": null,
+        "egx": 0,
+        "isin": "EGS30221C013",
+        "companyName": "العربية لمنتجات الألبان\" آراب ديرى - باندا\"",
+        "companyNameArabic": "The Arab Dairy Products Co. Arab Dairy - Panda",
+        "sectorId": 19,
+        "attachments": []
+      },
+      {
+        "code": 299591,
+        "dateStamp": "2026-12-17T09:53:17",
+        "heading": "Al Ahly Securitization 3rd Iss 6th Pro Tranche A Dec 2026 VR (EGBAHSC3P6ACV) Declares Bond Dividends for Coupon No. (5) ",
+        "content": "Issuer Name : Al Ahly Securitization 3rd Iss 6th Pro Tranche A Dec 2026 VR<br />ISIN Code : EGB69801S516<br />Reuters Code : EGBAHSC3P6ACV<br />Interest Type : Floating<br />Coupon Interest : 20.15% <br />Coupon Amount : EGP 0.00409<br />Coupon Number : 5<br />Coupon Date : 30/12/2026<br />Coupon Payment Date : 31/12/2026<br />Notes :  <br />Bond Redemption: EGP 0.23923  <br />",
+        "headingArabic": "سندات الاهلى للتوريق الإصدار الثالث برنامج سادس شريحة أ ديسمبر 2026 (EGBAHSC3P6ACV) يعلن عن توزيع كوبون السند رقم (5)",
+        "contentArabic": "المصدر : سندات الاهلى للتوريق الإصدار الثالث برنامج سادس شريحة أ ديسمبر 2026<br />كود الترقيم الدولي : EGB69801S516<br />كود رويتيرز : EGBAHSC3P6ACV<br />نوع الفائدة : متغيرة<br />معدل فائدة الكوبون : 20.15% <br />قيمة الكوبون : 0.00409 جم للسند<br />رقم الكوبون : 5<br />تاريخ الإستحقاق : 30/12/2026<br />تاريخ الصرف : 31/12/2026<br />ملاحظات :  <br />الإستهلاك من أصل السند: 0.23923 جم<br />",
+        "section": "General                                           ",
+        "sectionArabic": "الأخبار العامة                                    ",
+        "secId": 3,
+        "material": null,
+        "egx": 0,
+        "isin": "EGB69801S516",
+        "companyName": "سندات الاهلى للتوريق ص 3 ب 6 ش أ ديسمبر 2026 ع.م",
+        "companyNameArabic": "Al Ahly Securitization 3rd Iss 6th Pro Tra A Dec 2026 VR",
+        "sectorId": null,
+        "attachments": []
+      },
+      {
+        "code": 299590,
+        "dateStamp": "2026-12-17T09:50:54",
+        "heading": "Musharaka Sukuks Al Ahly SUKUK 3rd Iss Sep 2032 (EGAHLSK3CV) Declares Bond Dividends for Coupon No. (13) ",
+        "content": "Issuer Name : Musharaka Sukuks Al Ahly SUKUK 3rd Iss Sep 2032<br />ISIN Code : EGB698A1L037<br />Reuters Code : EGAHLSK3CV<br />Interest Type : Floating<br />Coupon Interest : 21.9654732176969% <br />Coupon Amount : EGP 18.65561<br />Coupon Number : 13<br />Coupon Date : 30/12/2026<br />Coupon Payment Date : 31/12/2026<br />",
+        "headingArabic": "صكوك مشاركة الاهلى للتصكيك الإصدار الثالث سبتمبر 2032 (EGAHLSK3CV) يعلن عن توزيع كوبون السند رقم (13)",
+        "contentArabic": "المصدر : صكوك مشاركة الاهلى للتصكيك الإصدار الثالث سبتمبر 2032<br />كود الترقيم الدولي : EGB698A1L037<br />كود رويتيرز : EGAHLSK3CV<br />نوع الفائدة : متغيرة<br />معدل فائدة الكوبون : 21.9654732176969% <br />قيمة الكوبون : 18.65561 جم للسند<br />رقم الكوبون : 13<br />تاريخ الإستحقاق : 30/12/2026<br />تاريخ الصرف : 31/12/2026<br />",
+        "section": "General                                           ",
+        "sectionArabic": "الأخبار العامة                                    ",
+        "secId": 3,
+        "material": null,
+        "egx": 0,
+        "isin": "EGB698A1L037",
+        "companyName": "صكوك مشاركة الاهلى للتصكيك ص 3 سبتمبر 2032 ع.م",
+        "companyNameArabic": "Musharaka Sukuks Al Ahly SUKUK 3rd Iss Sep 2032 VR",
+        "sectorId": null,
+        "attachments": []
+      },
+      {
         "code": 299589,
         "dateStamp": "2026-12-17T09:41:22",
         "heading": "Al Ahly SUKUK the First Issuance March 2032 (EGAHLSK01CV) Declares Bond Dividends for Coupon No. (18) ",
@@ -9528,78 +9636,6 @@
         "companyName": "سندات ثروة للتوريق ص 41  ش ج يونيو 2028 ذات عائد ثابت",
         "companyNameArabic": "Sarwa Securitization 41st Iss Tran C June 2028 Fixed Return",
         "sectorId": null,
-        "attachments": []
-      },
-      {
-        "code": 299573,
-        "dateStamp": "2026-12-16T16:16:53",
-        "heading": "Sharm Dreams Co. for Tourism Investment (SDTI.CA) - Listing Committee Decision",
-        "content": "Company Name : Sharm Dreams Co. for Tourism Investment<br />ISIN Code : EGS70571C012<br />Reuters Code : SDTI.CA<br />Content : <br />The Listing Committee held on 16/12/2026 decided to impose EGP 10000 penalty on the company due to the violation of Article (27) of the Listing Rules and to impose EGP 10000 penalty on the company due to the violation of Article (32) of the Listing Rules and Article (44) of the executive regulations and to impose EGP 10000 penalty on the company due to the violation of Article (34) of the Listing Rules and to impose EGP 10000 penalty on the company due to the violation of Article (46) of the Listing Rules and Article (64) of the executive regulations .<br />",
-        "headingArabic": "شارم دريمز للاستثمار السياحى (SDTI.CA) - قرار لجنة القيد ",
-        "contentArabic": "اسم الشركة : شارم دريمز للاستثمار السياحى<br />كود الترقيم الدولي : EGS70571C012<br />كود رويترز : SDTI.CA<br />مضمون الإعلان : <br />قررت لجنة القيد بجلستها المنعقدة بتاريخ 16/12/2026 الأتي:<br />• توقيع إلتزام مالي قدره 10000 جنيه على الشركة وذلك لعدم إلتزام الشركة بأحكام المادة (27) من قواعد قيد وشطب الأوراق المالية. <br />• توقيع إلتزام مالي قدره 10000 جنيه  على الشركة وذلك لعدم إلتزام الشركة بأحكام المادة (32) من قواعد قيد وشطب الأوراق المالية والمادة (44) من الإجراءات التنفيذية. <br />• توقيع إلتزام مالي قدره 10000 جنيه على الشركة وذلك لعدم التزام الشركة بأحكام المادة (34) من قواعد قيد وشطب الأوراق المالية.<br />• توقيع إلتزام مالي قدره 10000 جنيه على الشركة وذلك لعدم إلتزام الشركة بأحكام المادة (46) من قواعد قيد وشطب الأوراق المالية والمادة (64) من الإجراءات التنفيذية. <br />وطبقًا لعقد تنظيم قيد الأوراق المالية بجداول البورصة المصرية والمبرم مع الشركة على أن تقوم الشركة بسداد الإلتزام المالي خلال 15 يوم من تاريخ إخطار الشركة بقرار لجنة القيد.<br />",
-        "section": "General                                           ",
-        "sectionArabic": "الأخبار العامة                                    ",
-        "secId": 3,
-        "material": null,
-        "egx": 0,
-        "isin": "EGS70571C012",
-        "companyName": "شارم دريمز للاستثمار السياحى",
-        "companyNameArabic": "Sharm Dreams Co. for Tourism Investment",
-        "sectorId": 16,
-        "attachments": []
-      },
-      {
-        "code": 299572,
-        "dateStamp": "2026-12-16T16:11:18",
-        "heading": "South Valley Cement (SVCE.CA) - Listing Committee Decision",
-        "content": "Company Name : South Valley Cement<br />ISIN Code : EGS3C351C011<br />Reuters Code : SVCE.CA<br />Content : <br />The Listing Committee held on 16/12/2026 decided to impose EGP 10000 penalty on the company due to the violation of Article (32) of the Listing Rules and Article (44) of the executive regulations and to impose EGP 10000 penalty on the company due to the violation of Article (46) of the Listing Rules and Article (64) of the executive regulations.<br />",
-        "headingArabic": "جنوب الوادى للاسمنت (SVCE.CA) - قرار لجنة القيد ",
-        "contentArabic": "اسم الشركة : جنوب الوادى للاسمنت<br />كود الترقيم الدولي : EGS3C351C011<br />كود رويترز : SVCE.CA<br />مضمون الإعلان : <br />قررت لجنة القيد بجلستها المنعقدة بتاريخ 16/12/2026 توقيع إلتزام مالي قدره 10000 جنيه على الشركة وذلك لعدم إلتزام الشركة بأحكام المادة (32) من قواعد قيد وشطب الأوراق المالية والمادة (44) من الإجراءات التنفيذية.<br />توقيع إلتزام مالي قدره 10000 جنيه على الشركة وذلك لعدم إلتزام الشركة بأحكام المادة (46) من قواعد قيد وشطب الأوراق المالية والمادة (64) من الإجراءات التنفيذية.<br />وطبقًا لعقد تنظيم قيد الأوراق المالية بجداول البورصة المصرية والمبرم مع الشركة على أن تقوم الشركة بسداد الإلتزام المالي خلال 15 يوم من تاريخ إخطار الشركة بقرار لجنة القيد.<br />",
-        "section": "General                                           ",
-        "sectionArabic": "الأخبار العامة                                    ",
-        "secId": 3,
-        "material": null,
-        "egx": 0,
-        "isin": "EGS3C351C011",
-        "companyName": "جنوب الوادى للاسمنت",
-        "companyNameArabic": "South Valley Cement",
-        "sectorId": 27,
-        "attachments": []
-      },
-      {
-        "code": 299571,
-        "dateStamp": "2026-12-16T16:09:39",
-        "heading": "Drive Finance&Non Banking Services (DRVFN1P1B=CA) - Listing Committee Decision",
-        "content": "Company Name: Drive Finance&Non Banking Services 1st Iss 1st pTran B Jun27<br />ISIN Code :  EGB7CNX1L027<br />Reuters Code:  DRVFN1P1B=CA<br />Content : <br />The Listing Committee held on 16/12/2026 decided to address the company to abide by the provisions of Article 47 of the executive regulations.<br /><br />",
-        "headingArabic": "درايف للتمويل والخدمات المالية غير المصرفيةالاصدار الاول البرنامج الاول الشريحة ب يونيو 27 (DRVFN1P1B=CA)  ) - قرار لجنة القيد ",
-        "contentArabic": "المصدر : درايف للتمويل والخدمات المالية غير المصرفيةالاصدار الاول البرنامج الاول الشريحة ب يونيو 27<br />كود الترقيم الدولي : EGB7CNX1L027<br />كود رويتيرز : DRVFN1P1B=CA<br />قررت لجنة القيد بجلستها المنعقدة بتاريخ 16/12/2026  التنبيه على الشركة بالالتزام بأحكام المادة 47 من الإجراءات التنفيذية لقواعد قيد وشطب الأوراق المالية مستقبلًا. <br />",
-        "section": "General                                           ",
-        "sectionArabic": "الأخبار العامة                                    ",
-        "secId": 3,
-        "material": null,
-        "egx": 0,
-        "isin": "EGB7CNX1L027",
-        "companyName": "درايف للتمويل والخدمات المالية غير المصرفيةص1ب1ش ب يونيو 27",
-        "companyNameArabic": "Drive Finance&Non Banking Services 1st Iss 1st pTran B Jun27",
-        "sectorId": null,
-        "attachments": []
-      },
-      {
-        "code": 299570,
-        "dateStamp": "2026-12-16T16:06:39",
-        "heading": "Upper Egypt Flour Mills (UEFM.CA) - Listing Committee Decision",
-        "content": "Company Name : Upper Egypt Flour Mills<br />ISIN Code : EGS30451C016<br />Reuters Code : UEFM.CA<br />Content : <br />The Listing Committee held on 16/12/2026 decided to address the company to abide by the provisions of Article (34) of the Listing Rules.<br />",
-        "headingArabic": "مطاحن مصر العليا (UEFM.CA) - قرار لجنة القيد ",
-        "contentArabic": "اسم الشركة : مطاحن مصر العليا<br />كود الترقيم الدولي : EGS30451C016<br />كود رويترز : UEFM.CA<br />مضمون الإعلان : <br />قررت لجنة القيد بجلستها المنعقدة بتاريخ 16/12/2026 التنبيه علي الشركة بمراعاة أحكام المادة (34) من قواعد قيد وشطب الأوراق المالية مستقبلًا.<br />",
-        "section": "General                                           ",
-        "sectionArabic": "الأخبار العامة                                    ",
-        "secId": 3,
-        "material": null,
-        "egx": 0,
-        "isin": "EGS30451C016",
-        "companyName": "مطاحن مصر العليا",
-        "companyNameArabic": "Upper Egypt Flour Mills",
-        "sectorId": 19,
         "attachments": []
       }
     ],
