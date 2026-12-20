@@ -1,10 +1,10 @@
 {
   "source": "https://beta.egx.com.eg",
-  "lastUpdated": "2026-12-20 10:01:24 AM",
+  "lastUpdated": "2026-12-20 10:15:56 AM",
   "marketStatus": {
     "status": "Open",
     "status_ar": "مفتوح",
-    "statusDate": "2026-12-20T10:01:21"
+    "statusDate": "2026-12-20T10:15:50"
   },
   "indices": {
     "EGX30": null,
@@ -15,13 +15,13 @@
   "indexCharts": {
     "EGX30": {
       "live": {
-        "change": 4.48,
-        "changePer": 0.008954741775629351,
-        "high": 50040.13,
-        "close": 50033.84,
+        "change": 237.75,
+        "changePer": 0.4752209502580085,
+        "high": 50267.13,
+        "close": 50267.11,
         "open": 50029.36,
-        "low": 50029.36,
-        "ytdPercent": 19.6153,
+        "low": 49953.3,
+        "ytdPercent": 20.173,
         "date": "2026-12-20T00:00:00"
       },
       "points": [
@@ -32,18 +32,30 @@
         {
           "time": "2026-12-20T10:00:00",
           "value": 50040.13
+        },
+        {
+          "time": "2026-12-20T10:05:00",
+          "value": 50110.98
+        },
+        {
+          "time": "2026-12-20T10:10:00",
+          "value": 50160.52
+        },
+        {
+          "time": "2026-12-20T10:15:00",
+          "value": 50267.13
         }
       ]
     },
     "SHARIAH": {
       "live": {
-        "change": 3.68,
-        "changePer": 0.06168938389404178,
-        "high": 5970.32,
-        "close": 5969.05,
+        "change": 72.63,
+        "changePer": 1.2175271609305038,
+        "high": 6038,
+        "close": 6038,
         "open": 5965.37,
-        "low": 5965.37,
-        "ytdPercent": 29.8249,
+        "low": 5963.18,
+        "ytdPercent": 31.3245,
         "date": "2026-12-20T00:00:00"
       },
       "points": [
@@ -54,18 +66,30 @@
         {
           "time": "2026-12-20T10:00:00",
           "value": 5970.32
+        },
+        {
+          "time": "2026-12-20T10:05:00",
+          "value": 6002.96
+        },
+        {
+          "time": "2026-12-20T10:10:00",
+          "value": 6012.91
+        },
+        {
+          "time": "2026-12-20T10:15:00",
+          "value": 6038
         }
       ]
     },
     "EGX70": {
       "live": {
-        "change": 34.15,
-        "changePer": 0.21368898522448607,
-        "high": 16015.32,
-        "close": 16015.32,
+        "change": 244.46,
+        "changePer": 1.5296752365440078,
+        "high": 16226.04,
+        "close": 16225.63,
         "open": 15981.17,
         "low": 15981.17,
-        "ytdPercent": 22.0184,
+        "ytdPercent": 23.6207,
         "date": "2026-12-20T00:00:00"
       },
       "points": [
@@ -76,18 +100,30 @@
         {
           "time": "2026-12-20T10:00:00",
           "value": 16011.4
+        },
+        {
+          "time": "2026-12-20T10:05:00",
+          "value": 16093.13
+        },
+        {
+          "time": "2026-12-20T10:10:00",
+          "value": 16164.83
+        },
+        {
+          "time": "2026-12-20T10:15:00",
+          "value": 16226.04
         }
       ]
     },
     "EGX100": {
       "live": {
-        "change": 37.93,
-        "changePer": 0.17626783416417308,
-        "high": 21556.35,
-        "close": 21556.32,
+        "change": 294.39,
+        "changePer": 1.3680856235062195,
+        "high": 21813.04,
+        "close": 21812.78,
         "open": 21518.39,
         "low": 21518.39,
-        "ytdPercent": 23.7029,
+        "ytdPercent": 25.1746,
         "date": "2026-12-20T00:00:00"
       },
       "points": [
@@ -98,6 +134,18 @@
         {
           "time": "2026-12-20T10:00:00",
           "value": 21552.99
+        },
+        {
+          "time": "2026-12-20T10:05:00",
+          "value": 21659.39
+        },
+        {
+          "time": "2026-12-20T10:10:00",
+          "value": 21740.46
+        },
+        {
+          "time": "2026-12-20T10:15:00",
+          "value": 21813.04
         }
       ]
     }
@@ -9279,6 +9327,78 @@
   "news": {
     "disclosure": [
       {
+        "code": 299665,
+        "dateStamp": "2026-12-20T10:14:14",
+        "heading": "Alexandria Containers and goods (ALCN.CA) - Decisions of the BoD Meeting ",
+        "content": "Company: Alexandria Containers and goods<br />Symbols: EGS42111C012<br />Reuters: ALCN.CA<br />Content: <br />Decisions of the Board of Directors' meeting held on 17/12/2026.<br /><br /><img style=\"vertical-align: middle;padding:3px;\" src=\"/images/pdf.gif\"> <a href=\"/downloads/Bulletins/348923_1.pdf\" target=\"_blank\">Decisions of the BoD Meeting in Arabic & English (579 KB)</a>",
+        "headingArabic": "الاسكندرية لتداول الحاويات والبضائع (ALCN.CA) - قرارات مجلس إدارة الشركة ",
+        "contentArabic": "اسم الشركة: الاسكندرية لتداول الحاويات والبضائع<br />كود الترقيم الدولي: EGS42111C012<br />كود رويترز: ALCN.CA<br />مضمون الإعلان : <br />قرارات مجلس إدارة الشركة بجلسته المنعقدة بتاريخ 17/12/2026.<br /><br /><img style=\"vertical-align: middle;padding:3px;\" src=\"/images/pdf.gif\"> <a href=\"/downloads/Bulletins/348923_1.pdf\" target=\"_blank\">قرارات مجلس إدارة الشركة باللغة العربية والإنجليزية (579 KB)</a>",
+        "section": "General                                           ",
+        "sectionArabic": "الأخبار العامة                                    ",
+        "secId": 3,
+        "material": null,
+        "egx": 0,
+        "isin": "EGS42111C012",
+        "companyName": "الاسكندرية لتداول الحاويات والبضائع",
+        "companyNameArabic": "Alexandria Containers and goods",
+        "sectorId": 22,
+        "attachments": []
+      },
+      {
+        "code": 299664,
+        "dateStamp": "2026-12-20T10:10:35",
+        "heading": "Release from The Arab Dairy Products Co. Arab Dairy - Panda (ADPC.CA) Regarding the Company’s Regulatory Framework ",
+        "content": "Company: The Arab Dairy Products Co. Arab Dairy - Panda <br />Symbols: EGS30221C013<br />Reuters: ADPC.CA<br />Content: <br />Release from the company regarding the company’s regulatory framework.<br /><img style=\"vertical-align: middle;padding:3px;\" src=\"/images/pdf.gif\"> <a href=\"/downloads/Bulletins/348922_1.pdf\" target=\"_blank\">Release from the Company (1,393 KB)</a>",
+        "headingArabic": "بيان من العربية لمنتجات الألبان\" آراب ديرى - باندا\" (ADPC.CA) بخصوص إطارها التنظيمي",
+        "contentArabic": "اسم الشركة: العربية لمنتجات الألبان\" آراب ديرى - باندا\" <br />كود الترقيم الدولي: EGS30221C013<br />كود رويترز: ADPC.CA<br />مضمون الإعلان :<br />بيان من الشركة بخصوص الإطار التنظيمي للشركة.<br /><img style=\"vertical-align: middle;padding:3px;\" src=\"/images/pdf.gif\"> <a href=\"/downloads/Bulletins/348922_1.pdf\" target=\"_blank\">بيان من الشركة  (1,393 KB)</a>",
+        "section": "General                                           ",
+        "sectionArabic": "الأخبار العامة                                    ",
+        "secId": 3,
+        "material": null,
+        "egx": 0,
+        "isin": "EGS30221C013",
+        "companyName": "العربية لمنتجات الألبان\" آراب ديرى - باندا\"",
+        "companyNameArabic": "The Arab Dairy Products Co. Arab Dairy - Panda",
+        "sectorId": 19,
+        "attachments": []
+      },
+      {
+        "code": 299663,
+        "dateStamp": "2026-12-20T10:07:06",
+        "heading": "Release from GPI For Urban Growth (GPIM.CA) Concerning the Purchase of Treasury Stocks  ",
+        "content": "Company: GPI For Urban Growth <br />Symbols: EGS213S1C010<br />Reuters: GPIM.CA<br />Content: <br />Release from the company concerning the purchase of treasury stocks on 17/12/2026 trading session.<br /><img style=\"vertical-align: middle;padding:3px;\" src=\"/images/pdf.gif\"> <a href=\"/downloads/Bulletins/348920_1.pdf\" target=\"_blank\">Release from the Company (210 KB)</a>",
+        "headingArabic": "بيان من جى بى اى للنمو العمرانى (GPIM.CA) بشأن شراء أسهم خزينة  ",
+        "contentArabic": "اسم الشركة: جى بى اى للنمو العمرانى <br />كود الترقيم الدولي: EGS213S1C010<br />كود رويترز: GPIM.CA<br />مضمون الإعلان :<br />بيان من الشركة بشأن شراء أسهم خزينة بجلسة 17/12/2026.<br /><img style=\"vertical-align: middle;padding:3px;\" src=\"/images/pdf.gif\"> <a href=\"/downloads/Bulletins/348920_1.pdf\" target=\"_blank\">بيان من الشركة (210 KB)</a>",
+        "section": "Insider Trading Executions/Treasury Stocks        ",
+        "sectionArabic": "تعاملات أعضاء الشركات وأسهم الخزينة               ",
+        "secId": 7,
+        "material": null,
+        "egx": 0,
+        "isin": "EGS213S1C010",
+        "companyName": "جى بى اى للنمو العمرانى",
+        "companyNameArabic": "GPI For Urban Growth",
+        "sectorId": 25,
+        "attachments": []
+      },
+      {
+        "code": 299662,
+        "dateStamp": "2026-12-20T10:04:26",
+        "heading": "Release from Universal For Paper and Packaging Materials (Unipack (UNIP.CA) Concerning the Board of Directors & the Executive Managers ",
+        "content": "Company: Universal For Paper and Packaging Materials - Unipack <br />Symbols: EGS38161C013<br />Reuters: UNIP.CA<br />Content: <br />Release from the company concerning the Board of Directors & the Executive Managers.<br /><img style=\"vertical-align: middle;padding:3px;\" src=\"/images/pdf.gif\"> <a href=\"/downloads/Bulletins/348918_1.pdf\" target=\"_blank\">Release from the Company (1,186 KB)</a>",
+        "headingArabic": "بيان من يونيفرسال لصناعة مواد التعبئة و التغليف و الورق - يونيباك (UNIP.CA) بخصوص إطارها التنظيمي ",
+        "contentArabic": "اسم الشركة: يونيفرسال لصناعة مواد التعبئة و التغليف و الورق - يونيباك <br />كود الترقيم الدولي: EGS38161C013<br />كود رويترز: UNIP.CA<br />مضمون الإعلان :<br />بيان من الشركة بخصوص الإطار التنظيمي للشركة.<br /><img style=\"vertical-align: middle;padding:3px;\" src=\"/images/pdf.gif\"> <a href=\"/downloads/Bulletins/348918_1.pdf\" target=\"_blank\">بيان من الشركة  (1,186 KB)</a>",
+        "section": "General                                           ",
+        "sectionArabic": "الأخبار العامة                                    ",
+        "secId": 3,
+        "material": null,
+        "egx": 0,
+        "isin": "EGS38161C013",
+        "companyName": "يونيفرسال لصناعة مواد التعبئة و التغليف و الورق - يونيباك",
+        "companyNameArabic": "Universal For Paper and Packaging Materials (Unipack",
+        "sectorId": 28,
+        "attachments": []
+      },
+      {
         "code": 299661,
         "dateStamp": "2026-12-20T10:01:07",
         "heading": "Universal For Paper and Packaging Materials - Unipack (UNIP.CA) - Decisions of the BoD Meeting ",
@@ -9563,78 +9683,6 @@
         "isin": "EGB697J1S299",
         "companyName": "سندات امان للتوريق الاصدار الثانى الشريحة ج ديسمبر 2026 ع.ث",
         "companyNameArabic": "Aman For Securitization 2nd Iss Tran C Dec 2026 FR",
-        "sectorId": null,
-        "attachments": []
-      },
-      {
-        "code": 299642,
-        "dateStamp": "2026-12-17T15:56:56",
-        "heading": "Aman For Securitization 2nd Iss Tranche D Dec 2027 FR (EGBAMSC2DCF) Declares Bond Dividends for Coupon No. (23) ",
-        "content": "Issuer Name : Aman For Securitization 2nd Iss Tranche D Dec 2027 FR<br />ISIN Code : EGB697J1S307<br />Reuters Code : EGBAMSC2DCF<br />Interest Type : Fixed<br />Coupon Interest : 24% <br />Coupon Amount : EGP 2.0383561644<br />Coupon Number : 23<br />Coupon Date : 30/12/2026<br />Coupon Payment Date : 31/12/2026<br />",
-        "headingArabic": "سندات امان للتوريق الاصدار الثانى الشريحة د ديسمبر 2027 (EGBAMSC2DCF) يعلن عن توزيع كوبون السند رقم (23)",
-        "contentArabic": "المصدر : سندات امان للتوريق الاصدار الثانى الشريحة د ديسمبر 2027<br />كود الترقيم الدولي : EGB697J1S307<br />كود رويتيرز : EGBAMSC2DCF<br />نوع الفائدة : ثابتة<br />معدل فائدة الكوبون : 24% <br />قيمة الكوبون : 2.0383561644 جم للسند<br />رقم الكوبون : 23<br />تاريخ الاستحقاق : 30/12/2026<br />تاريخ الصرف : 31/12/2026<br />",
-        "section": "General                                           ",
-        "sectionArabic": "الأخبار العامة                                    ",
-        "secId": 3,
-        "material": null,
-        "egx": 0,
-        "isin": "EGB697J1S307",
-        "companyName": "سندات امان للتوريق الاصدار الثانى الشريحة د ديسمبر 2027 ع.ث",
-        "companyNameArabic": "Aman For Securitization 2nd Iss Tran D Dec 2027 FR",
-        "sectorId": null,
-        "attachments": []
-      },
-      {
-        "code": 299641,
-        "dateStamp": "2026-12-17T15:54:47",
-        "heading": "Aman For Securitization 2nd Iss Tranche H OCT 2029 FR (EGBAMSC2HCV) Declares Bond Dividends for Coupon No. (23) ",
-        "content": "Issuer Name : Aman For Securitization 2nd Iss Tranche H OCT 2029 FR<br />ISIN Code : EGB697J1S315<br />Reuters Code : EGBAMSC2HCV<br />Interest Type : Floating<br />Coupon Interest : 24.75% <br />Coupon Amount : EGP 2.1020547945<br />Coupon Number : 23<br />Coupon Date : 30/12/2026<br />Coupon Payment Date : 31/12/2026<br />",
-        "headingArabic": "سندات امان للتوريق الاصدار الثانى الشريحة ه اكتوبر 2029 (EGBAMSC2HCV) يعلن عن توزيع كوبون السند رقم (23)",
-        "contentArabic": "المصدر : سندات امان للتوريق الاصدار الثانى الشريحة ه اكتوبر 2029<br />كود الترقيم الدولي : EGB697J1S315<br />كود رويتيرز : EGBAMSC2HCV<br />نوع الفائدة : متغيرة<br />معدل فائدة الكوبون : 24.75% <br />قيمة الكوبون : 2.1020547945 جم للسند<br />رقم الكوبون : 23<br />تاريخ الاستحقاق : 30/12/2026<br />تاريخ الصرف : 31/12/2026<br />",
-        "section": "General                                           ",
-        "sectionArabic": "الأخبار العامة                                    ",
-        "secId": 3,
-        "material": null,
-        "egx": 0,
-        "isin": "EGB697J1S315",
-        "companyName": "سندات امان للتوريق الاصدار الثانى الشريحة ه اكتوبر 2029 ع.م",
-        "companyNameArabic": "Aman For Securitization 2nd Iss Tran H OCT 2029 FR",
-        "sectorId": null,
-        "attachments": []
-      },
-      {
-        "code": 299640,
-        "dateStamp": "2026-12-17T15:52:05",
-        "heading": "Aman For Securitization 2nd Iss 2nd Pro Tranche B Jan 2027 VR (EGBAMSC2P2BCV) Declares Bond Dividends for Coupon No. (11) ",
-        "content": "Issuer Name : Aman For Securitization 2nd Iss 2nd Pro Tranche B Jan 2027 VR<br />ISIN Code : EGB697J1S398<br />Reuters Code : EGBAMSC2P2BCV<br />Interest Type : Floating<br />Coupon Interest : 20.4% <br />Coupon Amount : EGP 0.3154965107<br />Coupon Number : 11<br />Coupon Date : 30/12/2026<br />Coupon Payment Date : 31/12/2026<br />Notes :  <br />Bond Redemption: EGP 8.6792452830 <br />",
-        "headingArabic": "سندات امان للتوريق الاصدار الثانى برنامج الثانى الشريحة ب يناير 2027 (EGBAMSC2P2BCV) يعلن عن توزيع كوبون السند رقم (11)",
-        "contentArabic": "المصدر : سندات امان للتوريق الاصدار الثانى برنامج الثانى الشريحة ب يناير 2027<br />كود الترقيم الدولي : EGB697J1S398<br />كود رويتيرز : EGBAMSC2P2BCV<br />نوع الفائدة : متغيرة<br />معدل فائدة الكوبون : 20.4% <br />قيمة الكوبون : 0.3154965107 جم للسند<br />رقم الكوبون : 11<br />تاريخ الاستحقاق : 30/12/2026<br />تاريخ الصرف : 31/12/2026<br />ملاحظات :  <br />الإستهلاك من أصل السند : 8.6792452830 جم<br />",
-        "section": "General                                           ",
-        "sectionArabic": "الأخبار العامة                                    ",
-        "secId": 3,
-        "material": null,
-        "egx": 0,
-        "isin": "EGB697J1S398",
-        "companyName": "سندات امان للتوريق ص 2 ب 2 ش ب يناير 2027 ع.م",
-        "companyNameArabic": "Aman For Securitization 2nd Iss 2nd Pro Tra B Jan 2027 VR",
-        "sectorId": null,
-        "attachments": []
-      },
-      {
-        "code": 299639,
-        "dateStamp": "2026-12-17T15:49:33",
-        "heading": "Aman For Securitization 2nd Iss 2nd Pro Tranche C Dec 2027 VR (EGBAMSC2P2CCV) Declares Bond Dividends for Coupon No. (11) ",
-        "content": "Issuer Name : Aman For Securitization 2nd Iss 2nd Pro Tranche C Dec 2027 VR<br />ISIN Code : EGB697J1S406<br />Reuters Code : EGBAMSC2P2CCV<br />Interest Type : Floating<br />Coupon Interest : 21.05% <br />Coupon Amount : EGP 1.872739726<br />Coupon Number : 11<br />Coupon Date : 30/12/2026<br />Coupon Payment Date : 31/12/2026<br />",
-        "headingArabic": "سندات امان للتوريق الاصدار الثانى برنامج الثانى الشريحة ج ديسمبر 2027 (EGBAMSC2P2CCV) يعلن عن توزيع كوبون السند رقم (11)",
-        "contentArabic": "المصدر : سندات امان للتوريق الاصدار الثانى برنامج الثانى الشريحة ج ديسمبر 2027<br />كود الترقيم الدولي : EGB697J1S406<br />كود رويتيرز : EGBAMSC2P2CCV<br />نوع الفائدة : متغيرة<br />معدل فائدة الكوبون : 21.05% <br />قيمة الكوبون : 1.872739726 جم للسند<br />رقم الكوبون : 11<br />تاريخ الاستحقاق : 30/12/2026<br />تاريخ الصرف : 31/12/2026<br />",
-        "section": "General                                           ",
-        "sectionArabic": "الأخبار العامة                                    ",
-        "secId": 3,
-        "material": null,
-        "egx": 0,
-        "isin": "EGB697J1S406",
-        "companyName": "سندات امان للتوريق ص 2 ب 2 ش ج ديسمبر 2027 ع.م",
-        "companyNameArabic": "Aman For Securitization 2nd Iss 2nd Pro Tra C Dec 2027 VR",
         "sectorId": null,
         "attachments": []
       }
