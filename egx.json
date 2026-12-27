@@ -1,10 +1,10 @@
 {
   "source": "https://beta.egx.com.eg",
-  "lastUpdated": "2026-12-27 09:46:09 AM",
+  "lastUpdated": "2026-12-27 10:01:19 AM",
   "marketStatus": {
-    "status": "Closed",
-    "status_ar": "مغلق",
-    "statusDate": "2026-12-27T09:46:04"
+    "status": "Open",
+    "status_ar": "مفتوح",
+    "statusDate": "2026-12-27T10:01:16"
   },
   "indices": {
     "EGX30": null,
@@ -15,55 +15,91 @@
   "indexCharts": {
     "EGX30": {
       "live": {
-        "change": 0,
-        "changePer": 0,
-        "high": 50760.76,
-        "close": 50760.76,
+        "change": 25.88,
+        "changePer": 0.0509842642229943,
+        "high": 50792.98,
+        "close": 50786.64,
         "open": 50760.76,
         "low": 50760.76,
-        "ytdPercent": 21.3531,
+        "ytdPercent": 21.415,
         "date": "2026-12-27T00:00:00"
       },
-      "points": []
+      "points": [
+        {
+          "time": "2026-12-27T09:58:00",
+          "value": 50760.76
+        },
+        {
+          "time": "2026-12-27T10:00:00",
+          "value": 50792.98
+        }
+      ]
     },
     "SHARIAH": {
       "live": {
-        "change": 0,
-        "changePer": 0,
-        "high": 6067.52,
-        "close": 6067.52,
+        "change": 4.4,
+        "changePer": 0.07251727229576499,
+        "high": 6072.27,
+        "close": 6071.92,
         "open": 6067.52,
         "low": 6067.52,
-        "ytdPercent": 31.9666,
+        "ytdPercent": 32.0623,
         "date": "2026-12-27T00:00:00"
       },
-      "points": []
+      "points": [
+        {
+          "time": "2026-12-27T09:58:00",
+          "value": 6067.52
+        },
+        {
+          "time": "2026-12-27T10:00:00",
+          "value": 6072.27
+        }
+      ]
     },
     "EGX70": {
       "live": {
-        "change": 0,
-        "changePer": 0,
-        "high": 16673.32,
-        "close": 16673.32,
+        "change": 12.77,
+        "changePer": 0.07658942550133986,
+        "high": 16687.43,
+        "close": 16686.09,
         "open": 16673.32,
         "low": 16673.32,
-        "ytdPercent": 27.0316,
+        "ytdPercent": 27.1289,
         "date": "2026-12-27T00:00:00"
       },
-      "points": []
+      "points": [
+        {
+          "time": "2026-12-27T09:58:00",
+          "value": 16673.32
+        },
+        {
+          "time": "2026-12-27T10:00:00",
+          "value": 16687.43
+        }
+      ]
     },
     "EGX100": {
       "live": {
-        "change": 0,
-        "changePer": 0,
-        "high": 22305.17,
-        "close": 22305.17,
+        "change": 16.39,
+        "changePer": 0.07348072218234607,
+        "high": 22324.01,
+        "close": 22321.56,
         "open": 22305.17,
         "low": 22305.17,
-        "ytdPercent": 28.0003,
+        "ytdPercent": 28.0943,
         "date": "2026-12-27T00:00:00"
       },
-      "points": []
+      "points": [
+        {
+          "time": "2026-12-27T09:58:00",
+          "value": 22305.17
+        },
+        {
+          "time": "2026-12-27T10:00:00",
+          "value": 22324.01
+        }
+      ]
     }
   },
   "constituents": {
