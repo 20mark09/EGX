@@ -1,10 +1,10 @@
 {
   "source": "https://beta.egx.com.eg",
-  "lastUpdated": "2026-12-28 09:46:19 AM",
+  "lastUpdated": "2026-12-28 10:01:32 AM",
   "marketStatus": {
-    "status": "Closed",
-    "status_ar": "مغلق",
-    "statusDate": "2026-12-28T09:46:12"
+    "status": "Open",
+    "status_ar": "مفتوح",
+    "statusDate": "2026-12-28T10:01:26"
   },
   "indices": {
     "EGX30": null,
@@ -15,55 +15,91 @@
   "indexCharts": {
     "EGX30": {
       "live": {
-        "change": 0,
-        "changePer": 0,
-        "high": 50716.57,
-        "close": 50716.57,
+        "change": 8.27,
+        "changePer": 0.016306307780672075,
+        "high": 50724.84,
+        "close": 50724.84,
         "open": 50716.57,
         "low": 50716.57,
-        "ytdPercent": 21.2475,
+        "ytdPercent": 21.2672,
         "date": "2026-12-28T00:00:00"
       },
-      "points": []
+      "points": [
+        {
+          "time": "2026-12-28T09:58:00",
+          "value": 50716.57
+        },
+        {
+          "time": "2026-12-28T10:00:00",
+          "value": 50721.73
+        }
+      ]
     },
     "SHARIAH": {
       "live": {
-        "change": 0,
-        "changePer": 0,
-        "high": 6094,
-        "close": 6094,
+        "change": 1.3,
+        "changePer": 0.02133245815556285,
+        "high": 6095.3,
+        "close": 6095.3,
         "open": 6094,
-        "low": 6094,
-        "ytdPercent": 32.5425,
+        "low": 6093.97,
+        "ytdPercent": 32.5708,
         "date": "2026-12-28T00:00:00"
       },
-      "points": []
+      "points": [
+        {
+          "time": "2026-12-28T09:58:00",
+          "value": 6094
+        },
+        {
+          "time": "2026-12-28T10:00:00",
+          "value": 6094.43
+        }
+      ]
     },
     "EGX70": {
       "live": {
-        "change": 0,
-        "changePer": 0,
-        "high": 16717.43,
-        "close": 16717.43,
+        "change": -1.2,
+        "changePer": -0.007178136830840625,
+        "high": 16722.23,
+        "close": 16716.23,
         "open": 16717.43,
-        "low": 16717.43,
-        "ytdPercent": 27.3677,
+        "low": 16716.23,
+        "ytdPercent": 27.3586,
         "date": "2026-12-28T00:00:00"
       },
-      "points": []
+      "points": [
+        {
+          "time": "2026-12-28T09:58:00",
+          "value": 16717.43
+        },
+        {
+          "time": "2026-12-28T10:00:00",
+          "value": 16722.23
+        }
+      ]
     },
     "EGX100": {
       "live": {
-        "change": 0,
-        "changePer": 0,
-        "high": 22357.84,
-        "close": 22357.84,
+        "change": 3.13,
+        "changePer": 0.013999563464091343,
+        "high": 22364.61,
+        "close": 22360.97,
         "open": 22357.84,
         "low": 22357.84,
-        "ytdPercent": 28.3025,
+        "ytdPercent": 28.3205,
         "date": "2026-12-28T00:00:00"
       },
-      "points": []
+      "points": [
+        {
+          "time": "2026-12-28T09:58:00",
+          "value": 22357.84
+        },
+        {
+          "time": "2026-12-28T10:00:00",
+          "value": 22364.61
+        }
+      ]
     }
   },
   "constituents": {
@@ -9243,6 +9279,24 @@
   "news": {
     "disclosure": [
       {
+        "code": 299975,
+        "dateStamp": "2026-12-28T09:47:32",
+        "heading": "Tenth Of Ramadan Pharmaceutical Industries&Diagnostic-Rameda (RMDA.CA) - Minutes of the EGM (unnotarized) ",
+        "content": "Company: Tenth Of Ramadan Pharmaceutical Industries&Diagnostic-Rameda <br />Symbols: EGS381B1C015<br />Reuters: RMDA.CA<br />Content: <br />Minutes of the EGM held on 15/12/2026 (unnotarized).<br /><img style=\"vertical-align: middle;padding:3px;\" src=\"/images/pdf.gif\"> <a href=\"/downloads/Bulletins/349217_1.pdf\" target=\"_blank\">Minutes of the EGM (unnotarized) in Arabic & English (4,006 KB)</a>",
+        "headingArabic": "العاشر من رمضان للصناعات الدوائية والمستحضرات تشخيصية-راميدا (RMDA.CA) - محضر اجتماع الجمعية العامة غير العادية (غير موثق) ",
+        "contentArabic": "اسم الشركة: العاشر من رمضان للصناعات الدوائية والمستحضرات تشخيصية-راميدا <br />كود الترقيم الدولي: EGS381B1C015<br />كود رويترز: RMDA.CA<br />مضمون الإعلان :<br />محضر اجتماع الجمعية العامة غير العادية التي انعقدت يوم 15/12/2026 (غير موثق).<br /><img style=\"vertical-align: middle;padding:3px;\" src=\"/images/pdf.gif\"> <a href=\"/downloads/Bulletins/349217_1.pdf\" target=\"_blank\">محضر اجتماع الجمعية العامة غير العادية (غير موثق) باللغة العربية والإنجليزية (4,006 KB)</a>",
+        "section": "General Assemblies                                ",
+        "sectionArabic": "الجمعيات العامة                                   ",
+        "secId": 5,
+        "material": null,
+        "egx": 0,
+        "isin": "EGS381B1C015",
+        "companyName": "العاشر من رمضان للصناعات الدوائية والمستحضرات تشخيصية-راميدا",
+        "companyNameArabic": "Tenth Of Ramadan Pharmaceutical Industries&Diagnostic-Rameda",
+        "sectorId": 7,
+        "attachments": []
+      },
+      {
         "code": 299974,
         "dateStamp": "2026-12-28T09:43:02",
         "heading": "General Company For Land Reclamation,Development & Reconstru (AALR.CA) - AGM & EGM Invitation",
@@ -9576,24 +9630,6 @@
         "section": "General                                           ",
         "sectionArabic": "الأخبار العامة                                    ",
         "secId": 3,
-        "material": null,
-        "egx": 0,
-        "isin": "EGS65541C012",
-        "companyName": "القاهره للإستثمار و التنمية العقاريه سيرا للتعليم",
-        "companyNameArabic": "Cairo For Investment And Real Estate Developments-CIRA Edu",
-        "sectorId": 23,
-        "attachments": []
-      },
-      {
-        "code": 299955,
-        "dateStamp": "2026-12-27T13:22:31",
-        "heading": "Suspension of Trading cairo for investment and real estate development CIRA Educat (CIRA.CA) ",
-        "content": "Company Name : cairo for investment and real estate development CIRA Educat<br />ISIN Code : EGS65541C012<br />Reuters Code : CIRA.CA<br />Content : <br />It was decided to suspend trading on the company's shares starting from today's session on 27/12/2026, following the notice issued by EGX to the company on 27/12/2026 regarding the decisions of the company's Board of Directors in its meeting held on 24/12/2026.<br />",
-        "headingArabic": "إيقاف تعامل على القاهرةللاستثماروالتنميةالعقاريه سيراللتعليم   CIRAEducation (CIRA.CA) ",
-        "contentArabic": "اسم الشركة : القاهرةللاستثماروالتنميةالعقاريه سيراللتعليم   CIRAEducation<br />كود الترقيم الدولي : EGS65541C012<br />كود رويترز : CIRA.CA<br />مضمون الاعلان : <br />تقرر ايقاف التعامل على أسهم الشركة اعتبارًا من جلسة تداول اليوم الموافق 27/12/2026 في ضوء المخاطبة الصادرة من البورصة للشركة بتاريخ 27/12/2026 بشأن قرارات مجلس إدارة الشركة بجلسته المنعقدة بتاريخ 24/12/2026. <br /><br />",
-        "section": "Trading Notices                                   ",
-        "sectionArabic": "أخبار التداول                                     ",
-        "secId": 8,
         "material": null,
         "egx": 0,
         "isin": "EGS65541C012",
